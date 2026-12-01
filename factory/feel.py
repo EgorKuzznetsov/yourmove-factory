@@ -67,6 +67,7 @@ the wheel, the gibbet cage, Alcatraz solitary confinement, being sentenced to th
 The viewer IS the prisoner: second person ("You..."), present tense, 110 to 160 words, about 45 to 55 seconds.
 Use ONLY well documented history. If a device is probably a myth (like the iron maiden or the brazen bull),
 the script must say so in the last beat; that reveal is a great twist.
+Never present punishments that were done to dead bodies (like gibbeting) as done to the living.
 NO GORE: never describe blood, wounds, broken bones or body damage. Create horror with fear, sounds,
 waiting, darkness, the crowd watching, the time passing, the creak of wood and rope, and real numbers
 (years, hours, how many people). Keep it suitable for a 13+ audience. Never describe how to hurt someone today.
@@ -184,6 +185,42 @@ def ask_gemini(n, topics, theme="dark"):
     raise RuntimeError(f"Gemini недоступен: {last}")
 
 
+CHECK = """You are a strict history fact checker. Below is a JSON array of short video scripts.
+For each script: check every factual claim (dates, places, numbers, who it was done to, whether it really happened).
+Fix wrong or doubtful details with correct, well documented facts, or remove the doubtful detail.
+If the core premise of a script is false or presented misleadingly, set "ok" to false.
+Keep the same JSON structure, length and style. Add a key "ok" (true/false) and "note" (short reason) to each.
+Return ONLY the JSON array.
+
+"""
+
+
+def fact_check(items):
+    """Второй проход Gemini: исправляет неточности, помечает ложные истории ok=false."""
+    from .drafts import MODELS
+    key = os.environ["GEMINI_API_KEY"]
+    body = {"contents": [{"parts": [{"text": CHECK + json.dumps(items, ensure_ascii=False)}]}],
+            "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"}}
+    for model in MODELS:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}"
+        for attempt in range(3):
+            try:
+                res, _ = request("POST", url, data=body, timeout=180)
+                txt = res["candidates"][0]["content"]["parts"][0]["text"]
+                out = json.loads(re.sub(r"^```(json)?|```$", "", txt.strip()))
+                if isinstance(out, list) and len(out) == len(items):
+                    return out
+                break
+            except Exception as e:
+                if attempt < 2 and re.search(r"HTTP (503|429|500)", str(e)):
+                    time.sleep(15 * (attempt + 1))
+                    continue
+                print("⚠️  проверка фактов:", str(e)[:160])
+                break
+    print("⚠️  проверка фактов не удалась — оставляю как есть")
+    return items
+
+
 def card_text(st):
     lines = [f"🤖 НОВАЯ ИСТОРИЯ В ОЧЕРЕДИ {st['id']}", f"{st['topic']}", "", st["yt_title"], ""]
     lines += [f"• {b['text']}" for b in st["beats"][:4]] + ["…", "",
@@ -200,7 +237,7 @@ def generate(n=6, theme=None):
         theme = bank.load(os.path.join(bank.ROOT, "config.json"), {}).get("feelTheme", "dark")
     q = queue()
     topics = [s["topic"] for s in q] + [s["topic"] for s in bank.load(QUEUE.replace(".json", "_archive.json"), [])]
-    items = ask_gemini(n, topics, theme)
+    items = fact_check(ask_gemini(n, topics, theme))
     stamp = time.strftime("%m%d%H%M")
     drafts = bank.load(bank.DRAFTS, [])
     added = 0
@@ -208,6 +245,10 @@ def generate(n=6, theme=None):
         for k in ("topic", "title", "yt_title", "end"):
             it[k] = clean(it.get(k, ""))
         errs = validate(it)
+        if it.get("ok") is False:
+            errs.append("факт-чек: " + str(it.get("note", ""))[:120])
+        it.pop("ok", None)
+        it.pop("note", None)
         if errs or any(it["topic"].lower()[:18] == t.lower()[:18] for t in topics):
             print("отброшен:", it.get("topic"), errs)
             continue

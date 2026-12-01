@@ -492,156 +492,6 @@
     "series": "WHAT DID IT FEEL LIKE?"
   },
   {
-    "topic": "The Gibbet Cage, England, 1750s",
-    "title": "The Gibbet",
-    "yt_title": "What did it feel like inside a gibbet cage? 🦅",
-    "beats": [
-      {
-        "text": "Cold iron bars press tight against your cheek.",
-        "visual": "close",
-        "card": "",
-        "sub": "",
-        "scene": "cage",
-        "others": 0,
-        "fx": "lightning",
-        "red": [
-          "i",
-          "r",
-          "o"
-        ]
-      },
-      {
-        "text": "You are locked inside a human shaped cage of forged iron strips.",
-        "visual": "card",
-        "card": "1752",
-        "sub": "ENGLISH HIGHWAY",
-        "scene": "street",
-        "others": 2,
-        "fx": "none",
-        "red": [
-          "i",
-          "r",
-          "o"
-        ]
-      },
-      {
-        "text": "A hanging chain hoists the cage thirty feet into the stormy air.",
-        "visual": "wide",
-        "card": "",
-        "sub": "",
-        "scene": "cage",
-        "others": 2,
-        "fx": "none",
-        "red": [
-          "t",
-          "h",
-          "i"
-        ]
-      },
-      {
-        "text": "Travelers stop along the busy post road to stare up at you.",
-        "visual": "crowd",
-        "card": "",
-        "sub": "",
-        "scene": "crowd",
-        "others": 3,
-        "fx": "none",
-        "red": [
-          "s",
-          "t",
-          "a"
-        ]
-      },
-      {
-        "text": "The black metal heats up like an oven in the baking sunlight.",
-        "visual": "timer",
-        "card": "DAY 2",
-        "sub": "HEAT EXPOSURE",
-        "scene": "cage",
-        "others": 0,
-        "fx": "none",
-        "red": [
-          "h",
-          "e",
-          "a"
-        ]
-      },
-      {
-        "text": "You cannot sit or kneel because the cage matches your exact height.",
-        "visual": "close",
-        "card": "",
-        "sub": "",
-        "scene": "cage",
-        "others": 0,
-        "fx": "shake",
-        "red": [
-          "c",
-          "a",
-          "n"
-        ]
-      },
-      {
-        "text": "The wind rocks the cage back and forth with loud metallic shrieks.",
-        "visual": "wide",
-        "card": "",
-        "sub": "",
-        "scene": "cage",
-        "others": 0,
-        "fx": "none",
-        "red": [
-          "s",
-          "h",
-          "r"
-        ]
-      },
-      {
-        "text": "Flocks of hungry crows circle closer as your strength fades to nothing.",
-        "visual": "timer",
-        "card": "DAY 4",
-        "sub": "NO WATER",
-        "scene": "cage",
-        "others": 0,
-        "fx": "none",
-        "red": [
-          "c",
-          "r",
-          "o"
-        ]
-      },
-      {
-        "text": "Your name vanishes from court records as the seasons slowly pass.",
-        "visual": "stamp",
-        "card": "FORGOTTEN",
-        "sub": "",
-        "scene": "cage",
-        "others": 0,
-        "fx": "flash",
-        "red": [
-          "v",
-          "a",
-          "n"
-        ]
-      },
-      {
-        "text": "Gibbeting was designed so travelers would smell criminals miles before reaching town.",
-        "visual": "wide",
-        "card": "",
-        "sub": "",
-        "scene": "street",
-        "others": 1,
-        "fx": "none",
-        "red": [
-          "m",
-          "i",
-          "l"
-        ]
-      }
-    ],
-    "end": "Could you survive standing for four days?",
-    "id": "f1201213104",
-    "series": "WHAT DID IT FEEL LIKE?"
-  },
-  {
     "topic": "Alcatraz Solitary Confinement, The Hole, 1940s",
     "title": "The Hole",
     "yt_title": "What did it feel like in Alcatraz solitary? 🔒",
@@ -813,8 +663,8 @@
       {
         "text": "Guards push you toward an upright metal casing carved like a woman.",
         "visual": "card",
-        "card": "1857",
-        "sub": "NUREMBERG CASTLE",
+        "card": "1800s",
+        "sub": "NUREMBERG",
         "scene": "dungeon",
         "others": 2,
         "fx": "none",
@@ -839,7 +689,7 @@
         ]
       },
       {
-        "text": "They claim this ancient chamber has executed heretics for five hundred years.",
+        "text": "They claim this chamber has punished prisoners for hundreds of years.",
         "visual": "wide",
         "card": "",
         "sub": "",
@@ -909,7 +759,7 @@
         ]
       },
       {
-        "text": "Historians later proved the entire contraption was an elaborate Victorian hoax.",
+        "text": "Historians later proved the whole machine was a nineteenth century fake.",
         "visual": "stamp",
         "card": "MYTH",
         "sub": "",
@@ -923,7 +773,7 @@
         ]
       },
       {
-        "text": "Nineteenth century collectors built it out of scrap metal to sell museum tickets.",
+        "text": "Collectors pieced it together from old objects to sell museum tickets.",
         "visual": "wide",
         "card": "",
         "sub": "",
