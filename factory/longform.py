@@ -35,7 +35,7 @@ STATE = os.path.join(bank.ROOT, "state", "longform.json")
 OUT = os.path.join(bank.ROOT, "out")
 
 PROMPT = """You write narrated stories for the YouTube channel "YOUR MOVE". This is a long video: ONE complete,
-gripping story told by a narrator, 1300 to 1600 words in total, about 10 minutes when read aloud.
+gripping story told by a narrator, 1600 to 1900 words in total, about 11 minutes when read aloud.
 Original story, no real people or brands. Family friendly: no gore, drugs, politics or religion.
 Genre: mystery, a strange discovery, an unexpected kindness, a life-changing decision, a twist at the end.
 Hook the listener in the first two sentences. Build tension, add one surprising turn in the middle,
@@ -47,12 +47,12 @@ Return ONE JSON object with exactly these keys:
 "yt_title": catchy YouTube title, max 70 characters, may include one emoji,
 "thumb_text": 2-4 words in capitals for the thumbnail,
 "description": 2 sentences that make people want to watch, no spoilers,
-"scenes": array of 14 to 20 objects, each with:
+"scenes": array of 16 to 22 objects, each with:
    "chapter": short chapter name (2-4 words). Consecutive scenes may share a chapter. Use 5 to 8 chapters total,
    "scene": one of {scenes},
    "others": number of other characters on screen (0, 1 or 2),
    "mood": one of calm, tense, happy, sad, mystery,
-   "text": the narration for this scene, 60 to 120 words."""
+   "text": the narration for this scene, 70 to 120 words."""
 
 MOOD_TINT = {"calm": None, "tense": (180, 40, 40), "happy": (255, 190, 80), "sad": (60, 90, 170),
              "mystery": (110, 60, 180)}
@@ -106,10 +106,10 @@ def validate(st):
         if not st.get(k):
             errs.append(f"нет {k}")
     sc = st.get("scenes") or []
-    if not 10 <= len(sc) <= 24:
+    if not 12 <= len(sc) <= 26:
         errs.append(f"сцен {len(sc)}")
     words = sum(len(str(s.get("text", "")).split()) for s in sc)
-    if not 900 <= words <= 2000:
+    if not 1250 <= words <= 2300:
         errs.append(f"слов {words}")
     for s in sc:
         if s.get("scene") not in bank.SCENES:

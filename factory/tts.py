@@ -87,5 +87,7 @@ def speak(text, voice, rate, tmp_prefix):
                 return audio, words
             except Exception as e:  # сеть / смена API сервиса
                 last = e
-                print(f"⚠️  озвучка ({v}, попытка {attempt + 1}): {e}")
+                print(f"⚠️  озвучка ({v}, попытка {attempt + 1}): {str(e)[:120]}")
+                import time
+                time.sleep(3 * (attempt + 1))
     raise RuntimeError(f"Озвучка не удалась: {last}")
