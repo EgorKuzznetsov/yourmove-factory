@@ -25,11 +25,20 @@
   ],
   "autoApprove": true,
   "minQueue": 6,
-  "refillBatch": 10,
+  "refillBatch": 6,
   "subtitleStyle": "clean",
   "longform": {
     "weekday": 6,
     "time": "14:00"
   },
-  "longRate": "+0%"
+  "longRate": "+0%",
+  "format": "feel",
+  "feelRate": "+6%",
+  "feelHashtags": [
+    "#history",
+    "#whatwouldyoudo",
+    "#facts",
+    "#story",
+    "#shorts"
+  ]
 }

@@ -56,15 +56,23 @@ def _minus10(hhmm):
 
 def produce(story_id=None, publish=True, scheduled=False):
     cfg = config()
+    fmt = cfg.get("format", "feel")
     drafts.sync()
-    drafts.refill(cfg)
+    if fmt == "feel":
+        from . import feel
+        feel.refill(cfg)
+    else:
+        drafts.refill(cfg)
     if scheduled and not due_today(cfg):
         summary("Не время публикации или сегодня уже был ролик — пропуск")
         return
     if scheduled and publish and not os.environ.get("YT_REFRESH_TOKEN"):
         summary("YouTube ещё не подключён (нет YT_REFRESH_TOKEN) — плановый запуск пропущен")
         return
-    story = bank.next_story(story_id)
+    if fmt == "feel":
+        story = feel.next_story(story_id) or (bank.next_story(story_id) if story_id else None)
+    else:
+        story = bank.next_story(story_id)
     if not story:
         telegram.send_text("⚠️ YOUR MOVE: сценарии закончились. Ответь «+» на черновики или запусти drafts.")
         summary("Нет неопубликованных сценариев")
@@ -72,10 +80,15 @@ def produce(story_id=None, publish=True, scheduled=False):
     os.makedirs(OUT, exist_ok=True)
     path = os.path.join(OUT, f"{story['id']}.mp4")
     cover = os.path.join(OUT, f"{story['id']}.jpg")
-    from . import video  # тяжёлые зависимости грузим только для рендера
     t0 = time.time()
-    dur = video.render(story, cfg, path, cover)
-    m = meta.build(story, cfg)
+    if "beats" in story:
+        from . import feel
+        dur = feel.render(story, cfg, path, cover)
+        m = feel.meta(story, cfg)
+    else:
+        from . import video  # тяжёлые зависимости грузим только для рендера
+        dur = video.render(story, cfg, path, cover)
+        m = meta.build(story, cfg)
     summary(f"🎬 {story['id']} «{story['title']}»: {dur:.1f} с, рендер {time.time() - t0:.0f} с")
 
     from datetime import datetime
@@ -114,7 +127,7 @@ def produce(story_id=None, publish=True, scheduled=False):
         h = bank.history()
         h.append(entry)
         bank.save(bank.HISTORY, h)
-    left = bank.remaining()
+    left = feel.remaining() if fmt == "feel" else bank.remaining()
     if publish and left <= 4 and not (cfg.get("autoApprove", True) and os.environ.get("GEMINI_API_KEY")):
         telegram.send_text(f"📉 YOUR MOVE: в запасе {left} сценария(ев). Одобри черновики ответом «+».")
 
@@ -136,7 +149,7 @@ def validate():
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["produce", "preview", "drafts", "sync", "validate"])
+    ap.add_argument("cmd", choices=["produce", "preview", "drafts", "sync", "validate", "feel-refill"])
     ap.add_argument("--story", default="")
     ap.add_argument("--n", type=int, default=7)
     ap.add_argument("--no-publish", action="store_true")
@@ -152,6 +165,10 @@ def main():
             drafts.generate(a.n, auto=config().get("autoApprove", True))
         elif a.cmd == "sync":
             drafts.sync()
+        elif a.cmd == "feel-refill":
+            from . import feel
+            drafts.sync()
+            feel.generate(a.n)
         elif a.cmd == "validate":
             sys.exit(1 if validate() else 0)
     except Exception as e:

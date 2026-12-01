@@ -1,0 +1,131 @@
+[
+  {
+    "id": "f0001",
+    "topic": "Apollo 13 explosion, 1970",
+    "title": "Apollo 13",
+    "yt_title": "What would it feel like to be on Apollo 13? 🚀",
+    "end": "Would you have stayed calm?",
+    "beats": [
+      {
+        "text": "You are three hundred thousand kilometers from Earth. Then you hear a bang.",
+        "visual": "close",
+        "scene": "space",
+        "others": 0,
+        "fx": "shake",
+        "red": [
+          "bang"
+        ],
+        "card": "",
+        "sub": ""
+      },
+      {
+        "text": "April 1970. Apollo 13 is on its way to the Moon.",
+        "visual": "card",
+        "card": "1970",
+        "sub": "Apollo 13",
+        "scene": "space",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "Moon"
+        ]
+      },
+      {
+        "text": "An oxygen tank has exploded. Alarms are screaming inside the capsule.",
+        "visual": "wide",
+        "scene": "space",
+        "others": 2,
+        "fx": "flash",
+        "red": [
+          "exploded"
+        ],
+        "card": "",
+        "sub": ""
+      },
+      {
+        "text": "Houston, we have had a problem.",
+        "visual": "close",
+        "scene": "space",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "problem"
+        ],
+        "card": "",
+        "sub": ""
+      },
+      {
+        "text": "Your power is dying. The heaters shut down to save energy.",
+        "visual": "wide",
+        "scene": "space",
+        "others": 2,
+        "fx": "lightning",
+        "red": [
+          "dying"
+        ],
+        "card": "",
+        "sub": ""
+      },
+      {
+        "text": "The cabin drops to almost freezing. Your breath turns to fog.",
+        "visual": "timer",
+        "card": "87 HOURS",
+        "sub": "to get home",
+        "scene": "space",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "freezing"
+        ]
+      },
+      {
+        "text": "Millions of people on Earth are watching and praying.",
+        "visual": "crowd",
+        "scene": "crowd",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "Millions"
+        ],
+        "card": "",
+        "sub": ""
+      },
+      {
+        "text": "You use the lunar module as a lifeboat to get home.",
+        "visual": "wide",
+        "scene": "space",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "lifeboat"
+        ],
+        "card": "",
+        "sub": ""
+      },
+      {
+        "text": "Then, re entry. The radio goes silent. Nobody knows if you are alive.",
+        "visual": "close",
+        "scene": "space",
+        "others": 0,
+        "fx": "shake",
+        "red": [
+          "silent"
+        ],
+        "card": "",
+        "sub": ""
+      },
+      {
+        "text": "Finally a voice. Three parachutes open over the ocean.",
+        "visual": "stamp",
+        "card": "ALIVE",
+        "scene": "ocean",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "parachutes"
+        ],
+        "sub": ""
+      }
+    ]
+  }
+]

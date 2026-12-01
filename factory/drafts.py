@@ -161,6 +161,16 @@ def sync():
         if not d or d.get("status") not in ("sent", "auto"):
             continue
         changed = True
+        if d.get("kind") == "feel":
+            from . import feel
+            if text in ("-", "❌", "👎", "нет"):
+                if d["id"] in bank.published_ids():
+                    telegram.send_text(f"⚠️ {d['title']} уже опубликован, убрать нельзя")
+                else:
+                    feel.remove(d["id"])
+                    d["status"] = "rejected"
+                    telegram.send_text(f"🗑 {d['title']} убран из очереди")
+            continue
         if d["status"] == "auto":
             done = bank.published_ids()
             if text in ("-", "❌", "👎", "нет"):
