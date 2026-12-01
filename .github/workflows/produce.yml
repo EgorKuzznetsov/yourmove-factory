@@ -1,0 +1,63 @@
+name: produce
+# Каждый день в 18:00 по Берлину: следующий сценарий → озвучка → видео → YouTube Shorts + копия в Telegram.
+# Вручную: Actions → produce → Run workflow (можно указать id сценария, например s05).
+on:
+  workflow_dispatch:
+    inputs:
+      story: { description: "id сценария (пусто = следующий по очереди)", default: "" }
+      mode: { description: "publish = на YouTube, preview = только в Telegram", default: "publish" }
+  schedule:
+    # 16:00 и 17:00 UTC = 18:00 по Берлину летом / зимой. Лишний запуск фабрика пропускает сама.
+    - cron: "0 16,17 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: factory
+  cancel-in-progress: false
+
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - name: Зависимости
+        run: |
+          pip install -r requirements.txt
+          which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+      - name: Создать и опубликовать
+        env:
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            python -m factory.main produce --scheduled
+          elif [ "${{ github.event.inputs.mode }}" = "preview" ]; then
+            python -m factory.main preview --story "${{ github.event.inputs.story }}"
+          else
+            python -m factory.main produce --story "${{ github.event.inputs.story }}"
+          fi
+      - name: Сохранить видео (7 дней)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: videos
+          path: out/*.mp4
+          retention-days: 7
+          if-no-files-found: ignore
+      - name: Сохранить историю
+        if: always()
+        run: |
+          git config user.name "factory-bot"
+          git config user.email "factory-bot@users.noreply.github.com"
+          git add state stories
+          git diff --cached --quiet && exit 0
+          git commit -m "state: ${{ github.run_id }}"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done

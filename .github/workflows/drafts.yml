@@ -1,0 +1,36 @@
+name: drafts
+# Каждое воскресенье Gemini пишет 7 новых сценариев → они приходят тебе в Telegram на одобрение.
+on:
+  workflow_dispatch:
+    inputs:
+      n: { description: "Сколько черновиков", default: "7" }
+  schedule:
+    - cron: "17 9 * * 0"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: factory
+  cancel-in-progress: false
+
+jobs:
+  drafts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - env:
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -m factory.main drafts --n ${{ github.event.inputs.n || '7' }}
+      - run: |
+          git config user.name "factory-bot"
+          git config user.email "factory-bot@users.noreply.github.com"
+          git add state stories
+          git diff --cached --quiet && exit 0
+          git commit -m "drafts: ${{ github.run_id }}"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
