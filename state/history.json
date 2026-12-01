@@ -5,5 +5,13 @@
     "time": "2026-12-01 20:15",
     "duration": 50.9,
     "status": "telegram_only"
+  },
+  {
+    "story": "s01",
+    "title": "The Envelope",
+    "time": "2026-12-01 21:04",
+    "duration": 50.9,
+    "status": "published",
+    "youtube": "https://youtube.com/shorts/XLmM9VUXsHs"
   }
 ]
