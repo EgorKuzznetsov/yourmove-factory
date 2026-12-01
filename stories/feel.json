@@ -790,5 +790,1003 @@
     "end": "Did you think the iron maiden was real?",
     "id": "f1201213106",
     "series": "WHAT DID IT FEEL LIKE?"
+  },
+  {
+    "topic": "Sentenced to the Galleys, Mediterranean, 1690s",
+    "title": "Chained to Oar",
+    "yt_title": "What did it feel like to be a galley slave? ⚓",
+    "beats": [
+      {
+        "text": "The heavy drum echoes and your massive oar plunges.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "ship",
+        "others": 0,
+        "fx": "shake",
+        "red": [
+          "h",
+          "e",
+          "a"
+        ]
+      },
+      {
+        "text": "You are condemned to the Mediterranean royal war fleet.",
+        "visual": "card",
+        "card": "1695",
+        "sub": "MEDITERRANEAN SEA",
+        "scene": "ship",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "c",
+          "o",
+          "n"
+        ]
+      },
+      {
+        "text": "You are chained by your left ankle to a narrow wooden bench.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "ship",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "c",
+          "h",
+          "a"
+        ]
+      },
+      {
+        "text": "Five other convicts share your thirty foot oar in cramped filth.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "ship",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "f",
+          "i",
+          "v"
+        ]
+      },
+      {
+        "text": "You must pull backward and forward for fourteen hours without rest.",
+        "visual": "timer",
+        "card": "14 HOURS",
+        "sub": "CONTINUOUS ROWING",
+        "scene": "ship",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "f",
+          "o",
+          "u"
+        ]
+      },
+      {
+        "text": "The Mediterranean sun bakes your back while sea salt crusts your eyes.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "ocean",
+        "others": 0,
+        "fx": "flash",
+        "red": [
+          "s",
+          "u",
+          "n"
+        ]
+      },
+      {
+        "text": "Over two hundred chained prisoners groan in rhythmic unison across the benches.",
+        "visual": "crowd",
+        "card": "",
+        "sub": "",
+        "scene": "crowd",
+        "others": 3,
+        "fx": "none",
+        "red": [
+          "g",
+          "r",
+          "o"
+        ]
+      },
+      {
+        "text": "Officers pace the central gangway with whips, watching for any slowing oars.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "ship",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "w",
+          "h",
+          "i"
+        ]
+      },
+      {
+        "text": "You will serve ten full years before anyone considers your release.",
+        "visual": "timer",
+        "card": "10 YEARS",
+        "sub": "MINIMUM SENTENCE",
+        "scene": "ship",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "t",
+          "e",
+          "n"
+        ]
+      },
+      {
+        "text": "You are no longer a citizen, only military rowing power.",
+        "visual": "stamp",
+        "card": "CONDEMNED",
+        "sub": "PROPERTY OF KING",
+        "scene": "ship",
+        "others": 0,
+        "fx": "shake",
+        "red": [
+          "r",
+          "o",
+          "w"
+        ]
+      },
+      {
+        "text": "Many French galley slaves spent their entire sentences sleeping and eating on that exact wooden bench.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "ship",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "e",
+          "n",
+          "t"
+        ]
+      }
+    ],
+    "end": "Could you survive ten years chained to that bench?",
+    "id": "f1201213901",
+    "series": "WHAT DID IT FEEL LIKE?"
+  },
+  {
+    "topic": "The Ducking Stool, England, 1620s",
+    "title": "Under the River",
+    "yt_title": "What did it feel like on the ducking stool? 🌊",
+    "beats": [
+      {
+        "text": "Cold green river water fills your nose and ears.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "water",
+        "others": 0,
+        "fx": "shake",
+        "red": [
+          "r",
+          "i",
+          "v"
+        ]
+      },
+      {
+        "text": "You are brought to the town riverbank by armed constables.",
+        "visual": "card",
+        "card": "1624",
+        "sub": "RIVER THAMES, ENGLAND",
+        "scene": "street",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "a",
+          "r",
+          "m"
+        ]
+      },
+      {
+        "text": "You are strapped tightly into an oak armchair mounted on a seesaw beam.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "chair",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "s",
+          "t",
+          "r"
+        ]
+      },
+      {
+        "text": "The local parish accused you of scolding and quarreling with neighbors.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "street",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "q",
+          "u",
+          "a"
+        ]
+      },
+      {
+        "text": "Hundreds of townspeople gather along the muddy bank, jeering and clapping.",
+        "visual": "crowd",
+        "card": "",
+        "sub": "",
+        "scene": "crowd",
+        "others": 3,
+        "fx": "none",
+        "red": [
+          "j",
+          "e",
+          "e"
+        ]
+      },
+      {
+        "text": "Heavy ropes groan as the timber beam swings you over deep water.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "water",
+        "others": 0,
+        "fx": "shake",
+        "red": [
+          "r",
+          "o",
+          "p"
+        ]
+      },
+      {
+        "text": "The chair suddenly plunges underwater for sixty agonizing seconds.",
+        "visual": "timer",
+        "card": "60 SECONDS",
+        "sub": "HELD UNDERWATER",
+        "scene": "water",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "p",
+          "l",
+          "u"
+        ]
+      },
+      {
+        "text": "They hoist you sputtering back into the cold breeze to cough up silt.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "chair",
+        "others": 1,
+        "fx": "shake",
+        "red": [
+          "c",
+          "o",
+          "u"
+        ]
+      },
+      {
+        "text": "You face four more sudden dips before the crowd satisfies their curiosity.",
+        "visual": "timer",
+        "card": "5 TIMES",
+        "sub": "TOTAL IMMERSIONS",
+        "scene": "chair",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "f",
+          "o",
+          "u"
+        ]
+      },
+      {
+        "text": "Your voice and dignity are crushed beneath the murky river.",
+        "visual": "stamp",
+        "card": "SILENCED",
+        "sub": "PUBLIC DISGRACE",
+        "scene": "chair",
+        "others": 0,
+        "fx": "flash",
+        "red": [
+          "c",
+          "r",
+          "u"
+        ]
+      },
+      {
+        "text": "English courts used the ducking stool almost exclusively against women who publicly spoke their minds.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "street",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "s",
+          "p",
+          "o"
+        ]
+      }
+    ],
+    "end": "Could you stay calm as the chair dips into the river?",
+    "id": "f1201213902",
+    "series": "WHAT DID IT FEEL LIKE?"
+  },
+  {
+    "topic": "The Scold's Bridle, Scotland, 1650s",
+    "title": "The Iron Mask",
+    "yt_title": "What did it feel like in a scold's bridle? ⛓️",
+    "beats": [
+      {
+        "text": "Cold iron snaps shut tightly around your entire head.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 0,
+        "fx": "shake",
+        "red": [
+          "c",
+          "o",
+          "l"
+        ]
+      },
+      {
+        "text": "You are condemned by the town council for disrespectful speech.",
+        "visual": "card",
+        "card": "1653",
+        "sub": "EDINBURGH, SCOTLAND",
+        "scene": "cell",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "c",
+          "o",
+          "n"
+        ]
+      },
+      {
+        "text": "A heavy iron cage locks around your skull with a brass padlock.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "chair",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "i",
+          "r",
+          "o"
+        ]
+      },
+      {
+        "text": "A flat iron tongue plate presses directly into your mouth, forcing your jaw open.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "t",
+          "o",
+          "n"
+        ]
+      },
+      {
+        "text": "The town officer attaches a lead chain to the front of your mask.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "street",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "l",
+          "e",
+          "a"
+        ]
+      },
+      {
+        "text": "He leads you like cattle through the bustling stone marketplace.",
+        "visual": "crowd",
+        "card": "",
+        "sub": "",
+        "scene": "crowd",
+        "others": 3,
+        "fx": "none",
+        "red": [
+          "m",
+          "a",
+          "r"
+        ]
+      },
+      {
+        "text": "Crowds point, toss rotten fruit, and ring iron bells in your face.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "street",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "i",
+          "r",
+          "o"
+        ]
+      },
+      {
+        "text": "You must march through every neighborhood for four exhausting hours.",
+        "visual": "timer",
+        "card": "4 HOURS",
+        "sub": "FORCED MARCH",
+        "scene": "street",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "f",
+          "o",
+          "u"
+        ]
+      },
+      {
+        "text": "Over two miles of walking without the ability to swallow or speak.",
+        "visual": "timer",
+        "card": "2 MILES",
+        "sub": "PUBLIC SHAME",
+        "scene": "street",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "t",
+          "w",
+          "o"
+        ]
+      },
+      {
+        "text": "You are thoroughly disgraced in front of everyone you know.",
+        "visual": "stamp",
+        "card": "SHAMED",
+        "sub": "VOICE FORBIDDEN",
+        "scene": "street",
+        "others": 0,
+        "fx": "shake",
+        "red": [
+          "d",
+          "i",
+          "s"
+        ]
+      },
+      {
+        "text": "Church elders kept these branks hanging on chapel walls as a visual threat to all parishioners.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "room",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "v",
+          "i",
+          "s"
+        ]
+      }
+    ],
+    "end": "Could you walk four hours without saying a word?",
+    "id": "f1201213903",
+    "series": "WHAT DID IT FEEL LIKE?"
+  },
+  {
+    "topic": "Peine Forte et Dure, Salem, 1692",
+    "title": "More Weight",
+    "yt_title": "What did it feel like to be pressed in Salem? 🪨",
+    "beats": [
+      {
+        "text": "Another massive stone drops heavily onto the wooden board.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "room",
+        "others": 0,
+        "fx": "shake",
+        "red": [
+          "m",
+          "a",
+          "s"
+        ]
+      },
+      {
+        "text": "You are accused of witchcraft during the Salem hysteria.",
+        "visual": "card",
+        "card": "1692",
+        "sub": "SALEM, MASSACHUSETTS",
+        "scene": "room",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "w",
+          "i",
+          "t"
+        ]
+      },
+      {
+        "text": "You lie flat on your back on hard frozen ground.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "dungeon",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "f",
+          "r",
+          "o"
+        ]
+      },
+      {
+        "text": "Thick oak planks rest squarely over your ribs and chest.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "room",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "o",
+          "a",
+          "k"
+        ]
+      },
+      {
+        "text": "Judges demand you enter a plea of guilty or not guilty.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "room",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "e",
+          "n",
+          "t"
+        ]
+      },
+      {
+        "text": "If you plead, the court confiscates your farm from your children.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "room",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "c",
+          "o",
+          "n"
+        ]
+      },
+      {
+        "text": "Sheriffs add rough field boulders over two agonizing days.",
+        "visual": "timer",
+        "card": "2 DAYS",
+        "sub": "UNDER CRUSHING WEIGHT",
+        "scene": "room",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "f",
+          "i",
+          "e"
+        ]
+      },
+      {
+        "text": "Over eight hundred pounds now compress every shallow gasp of breath.",
+        "visual": "timer",
+        "card": "800 LBS",
+        "sub": "TOTAL HEAVY ROCK",
+        "scene": "room",
+        "others": 0,
+        "fx": "shake",
+        "red": [
+          "s",
+          "h",
+          "a"
+        ]
+      },
+      {
+        "text": "Spectators and magistrates lean in closely, begging you to utter a plea.",
+        "visual": "crowd",
+        "card": "",
+        "sub": "",
+        "scene": "crowd",
+        "others": 3,
+        "fx": "none",
+        "red": [
+          "b",
+          "e",
+          "g"
+        ]
+      },
+      {
+        "text": "You stare back and whisper your final request: more weight.",
+        "visual": "stamp",
+        "card": "DEFIANT",
+        "sub": "SILENT VICTORY",
+        "scene": "room",
+        "others": 1,
+        "fx": "lightning",
+        "red": [
+          "m",
+          "o",
+          "r"
+        ]
+      },
+      {
+        "text": "Eighty-one year old Giles Corey died silent, successfully preserving his entire family inheritance from government seizure.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "room",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "f",
+          "a",
+          "m"
+        ]
+      }
+    ],
+    "end": "Would you have stayed silent to protect your children?",
+    "id": "f1201213904",
+    "series": "WHAT DID IT FEEL LIKE?"
+  },
+  {
+    "topic": "The Brazen Bull, Ancient Sicily, 550 BC",
+    "title": "The Bronze Beast",
+    "yt_title": "What did it feel like inside the Brazen Bull? 🔥",
+    "beats": [
+      {
+        "text": "The brass hatch slams shut, trapping you in darkness.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "room",
+        "others": 0,
+        "fx": "shake",
+        "red": [
+          "b",
+          "r",
+          "a"
+        ]
+      },
+      {
+        "text": "You are condemned by the ruthless ruler Phalaris.",
+        "visual": "card",
+        "card": "550 BC",
+        "sub": "AGRIGENTO, SICILY",
+        "scene": "room",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "r",
+          "u",
+          "t"
+        ]
+      },
+      {
+        "text": "You are trapped inside a hollow bronze sculpture of a giant bull.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "room",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "b",
+          "r",
+          "o"
+        ]
+      },
+      {
+        "text": "Soldiers build a roaring wood fire directly underneath the bronze belly.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "city",
+        "others": 2,
+        "fx": "flash",
+        "red": [
+          "r",
+          "o",
+          "a"
+        ]
+      },
+      {
+        "text": "The curved metal floor quickly becomes too hot for your skin.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "room",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "t",
+          "o",
+          "o"
+        ]
+      },
+      {
+        "text": "Special brass acoustic pipes convert your desperate shouts into musical bull bellows.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "room",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "a",
+          "c",
+          "o"
+        ]
+      },
+      {
+        "text": "The tyrant and his guests feast outside, amused by the roaring bronze.",
+        "visual": "crowd",
+        "card": "",
+        "sub": "",
+        "scene": "crowd",
+        "others": 3,
+        "fx": "none",
+        "red": [
+          "f",
+          "e",
+          "a"
+        ]
+      },
+      {
+        "text": "Interior air reaches scorching heat within two unbearable hours.",
+        "visual": "timer",
+        "card": "2 HOURS",
+        "sub": "RISING HEAT",
+        "scene": "room",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "s",
+          "c",
+          "o"
+        ]
+      },
+      {
+        "text": "This nightmarish punishment became one of history's most famous horror tales.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "city",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "h",
+          "o",
+          "r"
+        ]
+      },
+      {
+        "text": "Historians confirm the Brazen Bull was almost certainly political myth and propaganda.",
+        "visual": "stamp",
+        "card": "MYTH",
+        "sub": "HISTORICAL FICTION",
+        "scene": "room",
+        "others": 0,
+        "fx": "flash",
+        "red": [
+          "p",
+          "o",
+          "l"
+        ]
+      },
+      {
+        "text": "No archaeological evidence or contemporary ancient records prove anyone was ever placed inside such a device.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "city",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "n",
+          "o",
+          ""
+        ]
+      }
+    ],
+    "end": "Did you believe the Brazen Bull was a real device?",
+    "id": "f1201213905",
+    "series": "WHAT DID IT FEEL LIKE?"
+  },
+  {
+    "topic": "The Strappado, Spanish Inquisition, 1610s",
+    "title": "Hanging in Dark",
+    "yt_title": "What did it feel like on the Strappado? ⛓️",
+    "beats": [
+      {
+        "text": "The taut rope yanks you suddenly off the floor.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "dungeon",
+        "others": 0,
+        "fx": "shake",
+        "red": [
+          "t",
+          "a",
+          "u"
+        ]
+      },
+      {
+        "text": "You are brought before secret interrogators of the Holy Office.",
+        "visual": "card",
+        "card": "1610",
+        "sub": "MADRID, SPAIN",
+        "scene": "dungeon",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "H",
+          "o",
+          "l"
+        ]
+      },
+      {
+        "text": "Your wrists are bound firmly together behind your back with coarse cord.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "dungeon",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "b",
+          "o",
+          "u"
+        ]
+      },
+      {
+        "text": "The line runs through a wooden pulley bolted thirty feet high above.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "dungeon",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "w",
+          "o",
+          "o"
+        ]
+      },
+      {
+        "text": "Guards pull on the hemp rope, hoisting you toward the ceiling rafters.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "dungeon",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "h",
+          "o",
+          "i"
+        ]
+      },
+      {
+        "text": "You hang suspended twenty feet high while your shoulders bear your weight.",
+        "visual": "timer",
+        "card": "20 FEET",
+        "sub": "SUSPENDED IN AIR",
+        "scene": "dungeon",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "h",
+          "a",
+          "n"
+        ]
+      },
+      {
+        "text": "A seated magistrate dips his quill, demanding you confess to heresy.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "dungeon",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "c",
+          "o",
+          "n"
+        ]
+      },
+      {
+        "text": "You remain suspended in the cold damp dark for thirty silent minutes.",
+        "visual": "timer",
+        "card": "30 MINS",
+        "sub": "HANGING IN SILENCE",
+        "scene": "dungeon",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "t",
+          "h",
+          "i"
+        ]
+      },
+      {
+        "text": "Suddenly the guards release the line, sending you plummeting toward the flagstones.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "dungeon",
+        "others": 1,
+        "fx": "shake",
+        "red": [
+          "p",
+          "l",
+          "u"
+        ]
+      },
+      {
+        "text": "The rope snaps tight two feet above the ground, jolting your entire frame.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "dungeon",
+        "others": 2,
+        "fx": "shake",
+        "red": [
+          "s",
+          "n",
+          "a"
+        ]
+      },
+      {
+        "text": "The magistrate stands up slowly, asking for your final answer.",
+        "visual": "stamp",
+        "card": "CONFESS",
+        "sub": "INQUISITION DECREE",
+        "scene": "dungeon",
+        "others": 1,
+        "fx": "lightning",
+        "red": [
+          "f",
+          "i",
+          "n"
+        ]
+      },
+      {
+        "text": "The Strappado was widely favored by European inquisitions because it left no permanent external marks.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "dungeon",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "n",
+          "o",
+          ""
+        ]
+      }
+    ],
+    "end": "Would you have confessed before the rope dropped?",
+    "id": "f1201213906",
+    "series": "WHAT DID IT FEEL LIKE?"
   }
 ]
