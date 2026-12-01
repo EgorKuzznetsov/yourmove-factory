@@ -1,11 +1,9 @@
 name: drafts
-# Каждое воскресенье Gemini пишет 14 новых сценариев → они приходят тебе в Telegram на одобрение.
+# Вручную: Gemini пишет N новых сценариев. При autoApprove они сразу в очереди (автопополнение идёт и само в produce).
 on:
   workflow_dispatch:
     inputs:
       n: { description: "Сколько черновиков", default: "14" }
-  schedule:
-    - cron: "17 9 * * 0"
 
 permissions:
   contents: write

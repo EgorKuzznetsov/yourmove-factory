@@ -1,4 +1,10 @@
-"""Новые сценарии: Gemini пишет черновики → они приходят тебе в Telegram → ты одобряешь ответом.
+"""Новые сценарии от Gemini.
+
+Режим autoApprove (config.json, по умолчанию включён): фабрика сама дописывает сценарии в очередь,
+когда их остаётся меньше minQueue. В Telegram приходит каждый новый сценарий — ответь «-»,
+если хочешь убрать его до публикации, или «поле: текст», чтобы исправить.
+
+Режим autoApprove=false: Gemini пишет черновики → они приходят тебе в Telegram → ты одобряешь ответом.
 
   Ответь на сообщение с черновиком:  +  → сценарий попадает в очередь публикаций
                                      -  → черновик удаляется
@@ -51,27 +57,40 @@ def ask_gemini(n, titles):
 
 
 def card(d):
-    return (f"📝 ЧЕРНОВИК {d['id']}: {d['title']}  (сцена: {d['scene']}, поворот в {d['twist'].upper()})\n\n"
+    if d.get("status") == "auto" or d.get("_auto"):
+        head = f"🤖 НОВЫЙ СЦЕНАРИЙ В ОЧЕРЕДИ {d['id']}"
+        tail = "➡️ Уже в очереди. Ответь  -  чтобы убрать, или «поле: новый текст», чтобы исправить."
+    else:
+        head = f"📝 ЧЕРНОВИК {d['id']}"
+        tail = "➡️ Ответь на это сообщение:  +  одобрить,  -  удалить,\nили «поле: новый текст», чтобы исправить."
+    return (f"{head}: {d['title']}  (сцена: {d['scene']}, поворот в {d['twist'].upper()})\n\n"
             f"title: {d['yt_title']}\n\nhook: {d['hook']}\n\nsetup: {d['setup']}\n\n"
             f"choice_a: {d['choice_a']}\nchoice_b: {d['choice_b']}\n\na: {d['a']}\n\nb: {d['b']}\n\n"
-            f"end: {d['end']}\n\n➡️ Ответь на это сообщение:  +  одобрить,  -  удалить,\n"
-            f"или «поле: новый текст», чтобы исправить.")
+            f"end: {d['end']}\n\n{tail}")
 
 
-def send(d):
+def send(d, auto=False):
+    if auto:
+        d["status"] = "auto"
     msg = telegram.send_text(card(d), return_id=True)
     d["tg"] = msg
-    d["status"] = "sent"
+    if not auto and d.get("status") != "auto":
+        d["status"] = "sent"
 
 
-def generate(n=7):
+def clean_story(d):
+    return {k: v for k, v in d.items() if k not in ("tg", "status", "_auto")}
+
+
+def generate(n=7, auto=False):
     if not os.environ.get("GEMINI_API_KEY"):
         print("GEMINI_API_KEY не задан — пропускаю генерацию")
         return 0
     drafts = bank.load(bank.DRAFTS, [])
     titles = [s["title"] for s in bank.stories()] + [d["title"] for d in drafts]
     items = ask_gemini(n, titles)
-    stamp = time.strftime("%m%d")
+    stamp = time.strftime("%m%d%H")
+    stories = bank.stories()
     added = 0
     for i, it in enumerate(items):
         it = {k: (v.replace("—", ",").replace("–", ",") if isinstance(v, str) else v) for k, v in it.items()}
@@ -81,11 +100,16 @@ def generate(n=7):
         if errs or it["title"] in titles:
             print("отброшен:", it.get("title"), errs)
             continue
-        send(it)
+        titles.append(it["title"])
+        if auto:
+            stories.append(clean_story(it))
+        send(it, auto)
         drafts.append(it)
         added += 1
-    bank.save(bank.DRAFTS, drafts)
-    print(f"отправлено черновиков: {added}")
+    if auto:
+        bank.save(bank.STORIES, stories)
+    bank.save(bank.DRAFTS, drafts[-80:])
+    print(f"{'добавлено в очередь' if auto else 'отправлено черновиков'}: {added}")
     return added
 
 
@@ -109,13 +133,29 @@ def sync():
         text = (m.get("text") or "").strip()
         reply = (m.get("reply_to_message") or {}).get("message_id")
         d = by_msg.get(reply)
-        if not d or d.get("status") != "sent":
+        if not d or d.get("status") not in ("sent", "auto"):
             continue
         changed = True
+        if d["status"] == "auto":
+            done = bank.published_ids()
+            if text in ("-", "❌", "👎", "нет"):
+                if d["id"] in done:
+                    telegram.send_text(f"⚠️ {d['title']} уже опубликован, убрать нельзя")
+                else:
+                    stories = [x for x in stories if x["id"] != d["id"]]
+                    d["status"] = "rejected"
+                    telegram.send_text(f"🗑 {d['title']} убран из очереди")
+                continue
+            mm = re.match(r"^(\w+)\s*:\s*(.+)$", text, re.S)
+            if mm and mm.group(1) in d and d["id"] not in done:
+                d[mm.group(1)] = mm.group(2).strip()
+                stories = [clean_story(d) if x["id"] == d["id"] else x for x in stories]
+                errs = bank.validate(d)
+                telegram.send_text(("⚠️ " + "; ".join(errs)) if errs else f"✏️ {d['title']}: {mm.group(1)} исправлено")
+            continue
         if text in ("+", "✅", "👍", "ок", "ok", "да"):
             d["status"] = "approved"
-            s = {k: v for k, v in d.items() if k not in ("tg", "status")}
-            stories.append(s)
+            stories.append(clean_story(d))
             telegram.send_text(f"✅ {d['title']} в очереди. Сценариев в запасе: "
                                f"{sum(1 for x in stories if x['id'] not in bank.published_ids())}")
         elif text in ("-", "❌", "👎", "нет"):
@@ -130,6 +170,22 @@ def sync():
                     telegram.send_text("⚠️ " + "; ".join(errs))
                 send(d)
     if changed:
-        bank.save(bank.DRAFTS, [d for d in drafts if d.get("status") == "sent"])
+        bank.save(bank.DRAFTS, [d for d in drafts if d.get("status") in ("sent", "auto")][-80:])
         bank.save(bank.STORIES, stories)
     bank.save(bank.TG_STATE, st)
+
+
+def refill(cfg):
+    """Автопополнение очереди (autoApprove). Ошибки не мешают публикации."""
+    if not cfg.get("autoApprove", True) or not os.environ.get("GEMINI_API_KEY"):
+        return 0
+    left = bank.remaining()
+    need = int(cfg.get("minQueue", 6))
+    if left >= need:
+        return 0
+    try:
+        return generate(int(cfg.get("refillBatch", 10)), auto=True)
+    except Exception as e:
+        print("⚠️  автопополнение не удалось:", e)
+        telegram.send_text(f"⚠️ YOUR MOVE: Gemini не смог написать сценарии: {str(e)[:300]}")
+        return 0

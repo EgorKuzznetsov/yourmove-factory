@@ -57,6 +57,7 @@ def _minus10(hhmm):
 def produce(story_id=None, publish=True, scheduled=False):
     cfg = config()
     drafts.sync()
+    drafts.refill(cfg)
     if scheduled and not due_today(cfg):
         summary("Не время публикации или сегодня уже был ролик — пропуск")
         return
@@ -114,7 +115,7 @@ def produce(story_id=None, publish=True, scheduled=False):
         h.append(entry)
         bank.save(bank.HISTORY, h)
     left = bank.remaining()
-    if publish and left <= 4:
+    if publish and left <= 4 and not (cfg.get("autoApprove", True) and os.environ.get("GEMINI_API_KEY")):
         telegram.send_text(f"📉 YOUR MOVE: в запасе {left} сценария(ев). Одобри черновики ответом «+».")
 
 
@@ -148,7 +149,7 @@ def main():
             produce(a.story or None, publish=False)
         elif a.cmd == "drafts":
             drafts.sync()
-            drafts.generate(a.n)
+            drafts.generate(a.n, auto=config().get("autoApprove", True))
         elif a.cmd == "sync":
             drafts.sync()
         elif a.cmd == "validate":
