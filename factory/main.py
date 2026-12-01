@@ -49,6 +49,9 @@ def produce(story_id=None, publish=True, scheduled=False):
     if scheduled and not due_today(cfg):
         summary("Не время публикации или сегодня уже был ролик — пропуск")
         return
+    if scheduled and publish and not os.environ.get("YT_REFRESH_TOKEN"):
+        summary("YouTube ещё не подключён (нет YT_REFRESH_TOKEN) — плановый запуск пропущен")
+        return
     story = bank.next_story(story_id)
     if not story:
         telegram.send_text("⚠️ YOUR MOVE: сценарии закончились. Ответь «+» на черновики или запусти drafts.")

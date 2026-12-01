@@ -37,7 +37,7 @@ def history():
 
 
 def published_ids():
-    return {h["story"] for h in history() if h.get("status") in ("published", "locked_private", "telegram_only")}
+    return {h["story"] for h in history() if h.get("status") in ("published", "locked_private")}
 
 
 def next_story(story_id=None):
