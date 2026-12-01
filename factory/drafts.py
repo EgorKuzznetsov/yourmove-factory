@@ -23,7 +23,7 @@ from . import bank
 from .net import request
 from .publish import telegram
 
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+MODELS = [m for m in [os.environ.get("GEMINI_MODEL"), "gemini-3.8-flash", "gemini-flash-latest"] if m]
 
 PROMPT = """You write scripts for an animated YouTube Shorts channel "YOUR MOVE".
 Each story: the viewer is the hero, faces a dilemma, chooses A or B, then sees both outcomes.
@@ -46,14 +46,30 @@ Return a JSON array of {n} objects with exactly these keys:
 
 def ask_gemini(n, titles):
     key = os.environ["GEMINI_API_KEY"]
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent?key={key}"
     prompt = PROMPT.format(n=n, titles=", ".join(titles[-60:]), scenes=", ".join(bank.SCENES))
-    res, _ = request("POST", url, data={"contents": [{"parts": [{"text": prompt}]}],
-                                       "generationConfig": {"temperature": 1.0,
-                                                            "responseMimeType": "application/json"}})
-    txt = res["candidates"][0]["content"]["parts"][0]["text"]
-    txt = re.sub(r"^```(json)?|```$", "", txt.strip())
-    return json.loads(txt)
+    body = {"contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": {"temperature": 1.0, "responseMimeType": "application/json"}}
+    models, tried, last = list(MODELS), set(), None
+    while models:
+        model = models.pop(0)
+        if model in tried:
+            continue
+        tried.add(model)
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}"
+        try:
+            res, _ = request("POST", url, data=body)
+        except Exception as e:  # модель устарела → берём ту, что советует Google
+            last = e
+            hint = re.search(r"use models/([\w.\-]+)", str(e))
+            if hint:
+                models.insert(0, hint.group(1))
+            print(f"⚠️  Gemini {model}: {str(e)[:160]}")
+            continue
+        txt = res["candidates"][0]["content"]["parts"][0]["text"]
+        txt = re.sub(r"^```(json)?|```$", "", txt.strip())
+        print(f"Gemini: модель {model}")
+        return json.loads(txt)
+    raise RuntimeError(f"Gemini недоступен: {last}")
 
 
 def card(d):
