@@ -36,9 +36,10 @@
   "feelRate": "+6%",
   "feelHashtags": [
     "#history",
-    "#whatwouldyoudo",
+    "#darkhistory",
+    "#whatdiditfeellike",
     "#facts",
-    "#story",
     "#shorts"
-  ]
+  ],
+  "feelTheme": "dark"
 }

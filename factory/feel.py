@@ -27,9 +27,11 @@ SR = tts.SR
 QUEUE = os.path.join(bank.ROOT, "stories", "feel.json")
 VISUALS = ("wide", "close", "card", "timer", "stamp", "crowd")
 FXS = ("none", "lightning", "shake", "flash")
-HEAD = (540, 650)  # центр головы героя на общем плане
+HEAD = (540, 650)  # центр головы героя на общем плане (стоя)
+POSE = {"chair": ("sit", 1235), "rack": ("lie", 1195), "stocks": ("stand", 1562), "cage": ("stand", 1400),
+        "water": ("sit", 1470)}
 
-PROMPT = """You write scripts for YouTube Shorts in the series "What would it feel like?".
+PROMPT_SURVIVAL = """You write scripts for YouTube Shorts in the series "What would it feel like?".
 Each script puts the viewer INSIDE a real, well documented historical event, told in second person
 ("You are...", "You feel..."), present tense, 110 to 160 words, about 45 to 55 seconds read aloud.
 Use ONLY well known, verifiable facts (dates, places, numbers). If you are not sure about a number, leave it out.
@@ -57,6 +59,47 @@ Return a JSON array of {n} objects with exactly these keys:
    "red": 1 or 2 key words from the text to highlight in red,
 "end": a short question to the viewer, for example "Would you have stayed calm?"
 Use visuals in a varied rhythm: never the same visual three times in a row, at least 2 cards or timers."""
+
+PROMPT_DARK = """You write scripts for YouTube Shorts in the series "What did it feel like?" about DARK HISTORY:
+historical torture devices and punishments (for example the rack, the stocks and pillory, the ducking stool,
+the scold's bridle, keelhauling, the Tower of London, the Spanish Inquisition, Chinese water torture,
+the wheel, the gibbet cage, Alcatraz solitary confinement, being sentenced to the galleys).
+The viewer IS the prisoner: second person ("You..."), present tense, 110 to 160 words, about 45 to 55 seconds.
+Use ONLY well documented history. If a device is probably a myth (like the iron maiden or the brazen bull),
+the script must say so in the last beat; that reveal is a great twist.
+NO GORE: never describe blood, wounds, broken bones or body damage. Create horror with fear, sounds,
+waiting, darkness, the crowd watching, the time passing, the creak of wood and rope, and real numbers
+(years, hours, how many people). Keep it suitable for a 13+ audience. Never describe how to hurt someone today.
+
+STRUCTURE (very important for retention):
+beat 1: start IN THE MIDDLE of the most intense moment, max 9 words, visual "close", fx "shake" or "lightning".
+beat 2: a "card" with the year (card) and the place (sub), for example card "1590", sub "TOWER OF LONDON".
+beats 3+: how you got here, then the ordeal step by step, rising tension. Use at least 2 cards or timers
+  (hours, days, a number of people), one "crowd" beat if there was a public, and a "stamp" near the end
+  with a one word verdict (GUILTY, FREE, FORGOTTEN, MYTH...).
+last beat: a surprising true fact that makes people comment.
+Simple English. Short sentences. Never use dashes.
+Every script must be about a different method or place than these: {topics}.
+
+Return a JSON array of {n} objects with exactly these keys:
+"topic": the method and period, for example "The rack, Tower of London, 1590s",
+"title": 2 to 4 words,
+"yt_title": catchy YouTube title, max 70 characters, starts with "What did it feel like", may include one emoji,
+"beats": array of 9 to 14 objects, each:
+   "text": 6 to 16 words of narration,
+   "visual": one of wide, close, card, timer, stamp, crowd,
+   "card": text for card, timer or stamp visuals (max 12 characters), empty otherwise,
+   "sub": small caption under a card (max 24 characters), may be empty,
+   "scene": one of {scenes} (chair = a heavy chair with straps, rack = a stretching frame,
+            stocks = pillory, cage = hanging gibbet cage, water = dripping water, cell, dungeon, wheel, crowd),
+   "others": guards or judges on screen (0 to 3),
+   "fx": one of none, lightning, shake, flash,
+   "red": 1 or 2 key words from the text to highlight in red,
+"end": a short question to the viewer, for example "Could you have lasted one night?"
+Never the same visual three times in a row."""
+
+PROMPTS = {"survival": PROMPT_SURVIVAL, "dark": PROMPT_DARK}
+SERIES = {"survival": "WHAT WOULD IT FEEL LIKE?", "dark": "WHAT DID IT FEEL LIKE?"}
 
 
 # ======================================================================== очередь и Gemini
@@ -107,10 +150,11 @@ def validate(st):
     return errs
 
 
-def ask_gemini(n, topics):
+def ask_gemini(n, topics, theme="dark"):
     from .drafts import MODELS
     key = os.environ["GEMINI_API_KEY"]
-    prompt = PROMPT.format(n=n, topics="; ".join(topics[-80:]) or "none", scenes=", ".join(neon.SCENES))
+    prompt = PROMPTS.get(theme, PROMPT_DARK).format(n=n, topics="; ".join(topics[-80:]) or "none",
+                                                  scenes=", ".join(neon.SCENES))
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"temperature": 0.9, "responseMimeType": "application/json"}}
     models, tried, last = list(MODELS), set(), None
@@ -147,14 +191,16 @@ def card_text(st):
     return "\n".join(lines)
 
 
-def generate(n=6):
+def generate(n=6, theme=None):
     from .publish import telegram
     if not os.environ.get("GEMINI_API_KEY"):
         print("GEMINI_API_KEY не задан")
         return 0
+    if theme is None:
+        theme = bank.load(os.path.join(bank.ROOT, "config.json"), {}).get("feelTheme", "dark")
     q = queue()
-    topics = [s["topic"] for s in q]
-    items = ask_gemini(n, topics)
+    topics = [s["topic"] for s in q] + [s["topic"] for s in bank.load(QUEUE.replace(".json", "_archive.json"), [])]
+    items = ask_gemini(n, topics, theme)
     stamp = time.strftime("%m%d%H%M")
     drafts = bank.load(bank.DRAFTS, [])
     added = 0
@@ -166,6 +212,7 @@ def generate(n=6):
             print("отброшен:", it.get("topic"), errs)
             continue
         it["id"] = f"f{stamp}{i + 1:02d}"
+        it["series"] = SERIES.get(theme, "")
         q.append(it)
         topics.append(it["topic"])
         mid = telegram.send_text(card_text(it), return_id=True)
@@ -183,7 +230,7 @@ def refill(cfg):
     if remaining() >= int(cfg.get("minQueue", 6)):
         return 0
     try:
-        return generate(int(cfg.get("refillBatch", 6)))
+        return generate(int(cfg.get("refillBatch", 6)), cfg.get("feelTheme", "dark"))
     except Exception as e:
         from .publish import telegram
         print("⚠️  автопополнение:", e)
@@ -201,7 +248,7 @@ def remove(story_id):
 def plan(story, cfg, tmp):
     voice, rate = cfg.get("voice"), cfg.get("feelRate", "+6%")
     beats = [dict(b) for b in story["beats"]]
-    beats.append({"text": story["end"] + " Tell me in the comments.", "visual": "end", "fx": "none",
+    beats.append({"text": story["end"] + " Tell me in the comments.", "visual": "end", "fx": "none", "mouth": "flat",
                   "scene": "room", "others": 0, "card": "", "sub": "", "red": []})
     segs, t = [], 0.05
     for i, b in enumerate(beats):
@@ -372,9 +419,11 @@ class Renderer:
         if v in ("card", "timer", "end"):
             return 1.0 + 0.05 * p, (W / 2, H / 2)
         if v == "close":
-            return 1.75 + 0.12 * p, (HEAD[0], HEAD[1] + 200)
+            hx, hy = getattr(self, "head", HEAD)
+            return 1.75 + 0.12 * p, (hx, hy + 200)
         if v in ("wide", "stamp") and s["dur"] > 3.2 and p > 0.55:
-            return 1.5 + 0.1 * (p - 0.55), (HEAD[0], HEAD[1] + 260)
+            hx, hy = getattr(self, "head", HEAD)
+            return 1.5 + 0.1 * (p - 0.55), (hx, hy + 260)
         return 1.0 + 0.07 * p, (W / 2, H * 0.52)
 
     def frame(self, t):
@@ -388,11 +437,16 @@ class Renderer:
             others = s["others"]
             xs = {0: [], 1: [860], 2: [200, 880], 3: [170, 880, 1000]}[others]
             for k, x in enumerate(xs):
-                neon.xray(d, x, neon.FLOOR_Y - 10, 640, t, "red", 1.3 + k)
-            neon.xray(d, 540, neon.FLOOR_Y, 900, t, "white", 0.0, look=0.4 if others else 0.0,
-                      arms_up=0.7 if s["fx"] == "lightning" and int(t * 10) % 2 else 0.0)
+                neon.xray(d, x, neon.FLOOR_Y - 10, 640, t, "red", 1.3 + k, mouth="flat")
+            pose, fl = POSE.get(s["scene"], ("stand", neon.FLOOR_Y))
+            intense = s["fx"] in ("lightning", "shake")
+            hd = neon.figure(img, pose, 540, fl, 900 if pose != "lie" else 700, t, "white", 0.0,
+                        look=0.4 if others else 0.0, mouth="scream" if intense else s.get("mouth", "flat"),
+                        arms_up=0.7 if s["fx"] == "lightning" and int(t * 10) % 2 and pose == "stand" else 0.0)
+            self.head = (hd[0], hd[1]) if pose != "lie" else (540, hd[1] - 200)
+            d = ImageDraw.Draw(img, "RGBA")
             if s["fx"] == "lightning":
-                neon.lightning(img, 540 + 180 * math.sin(t * 3), 0, HEAD[0], HEAD[1] - 80, t, i)
+                neon.lightning(img, 540 + 180 * math.sin(t * 3), 0, self.head[0], self.head[1] - 80, t, i)
                 neon.lightning(img, 120, 80, 300, 900, t + 0.13, i + 9)
             if v == "stamp":
                 st = neon.stamp(d, s["card"], s["dur"] * 0.4, lt)
@@ -401,6 +455,8 @@ class Renderer:
         elif v == "crowd":
             for k, x in enumerate(range(130, 1000, 205)):
                 neon.xray(d, x, 1240, 560, t, "red", k * 0.7)
+        if v not in ("wide", "close", "stamp"):
+            self.head = HEAD
         z, (cx, cy) = self.zoom_for(s, lt)
         if s["fx"] == "shake" or (v in ("card", "timer", "stamp") and lt < 0.25):
             r = random.Random(int(t * 60))
@@ -415,6 +471,14 @@ class Renderer:
         img = img.convert("RGB")
         d = ImageDraw.Draw(img, "RGBA")
         caption(d, s, t)
+        if i == 0 and self.story.get("series"):
+            k = ease_out(prog(t, 0.15, 0.25))
+            f = font(46, "black")
+            txt_ = self.story["series"].upper()
+            w_ = f.getlength(txt_)
+            d.rounded_rectangle([W / 2 - w_ / 2 - 30, 420, W / 2 + w_ / 2 + 30, 490], 14,
+                                fill=neon.RED + (int(235 * k),))
+            d.text((W / 2, 456), txt_, font=f, fill=(255, 255, 255, int(255 * k)), anchor="mm")
         if s["fx"] == "flash" and lt < 0.5:
             d.rectangle([0, 0, W, H], fill=(255, 30, 40, int(120 * (1 - lt / 0.5))))
         if s["fx"] == "lightning" and int(t * 24) % 7 == 0:

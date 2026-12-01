@@ -203,9 +203,96 @@ SCENES = {"room": sc_room, "space": sc_space, "ship": sc_ship, "ocean": sc_ocean
           "crowd": sc_crowd}
 
 
+def sc_chair(L, r):
+    """Тяжёлое кресло с ремнями (как в примере): спинка из реек, подлокотники, ремни."""
+    L.neon_rect([300, 560, 780, 1180], RED, 5, 12)
+    for x in range(360, 740, 70):
+        L.line([(x, 620), (x, 1140)], (150, 80, 80), 8)
+    L.rect([220, 1180, 860, 1260], LINE, 6, 10, fill=(30, 18, 18, 255))
+    L.rect([200, 1040, 330, 1090], LINE, 5, 8, fill=(60, 36, 28, 255))
+    L.rect([750, 1040, 880, 1090], LINE, 5, 8, fill=(60, 36, 28, 255))
+    for x in (250, 830):
+        L.line([(x, 1260), (x, FLOOR_Y)], LINE, 8)
+    L.neon_line([(200, FLOOR_Y), (880, FLOOR_Y)], RED, 5)
+
+
+def sc_rack(L, r):
+    """Дыба: длинная рама, валы с обеих сторон, верёвки."""
+    L.rect([120, 1180, 960, 1240], LINE, 6, 8, fill=(40, 24, 20, 255))
+    for x in (150, 930):
+        L.line([(x, 1240), (x, FLOOR_Y)], LINE, 8)
+        L.neon_ellipse([x - 60, 1110, x + 60, 1230], RED, 5)
+        for a in range(0, 360, 60):
+            L.line([(x, 1170), (x + 80 * math.cos(math.radians(a)), 1170 + 80 * math.sin(math.radians(a)))], LINE, 4)
+
+
+def sc_cell(L, r):
+    """Тюремная камера: решётка, маленькое окно."""
+    L.neon_rect([380, 360, 700, 560], (200, 200, 220), 4, 6)
+    for x in range(420, 680, 60):
+        L.line([(x, 360), (x, 560)], LINE, 5)
+    for x in range(40, W, 90):
+        L.neon_line([(x, 0), (x, FLOOR_Y)], (170, 170, 185), 4)
+    L.line([(0, 700), (W, 700)], LINE, 5)
+
+
+def sc_dungeon(L, r):
+    """Темница: каменная арка, цепи на стене, факел."""
+    L.neon_line([(80, FLOOR_Y), (80, 760), (220, 480), (540, 380), (860, 480), (1000, 760), (1000, FLOOR_Y)],
+                (200, 120, 70), 5)
+    for y in range(500, 1450, 110):
+        off = 0 if (y // 110) % 2 else 70
+        for x in range(120 + off, 960, 140):
+            L.line([(x, y), (x + 120, y)], (90, 50, 40), 3)
+    for x in (300, 780):
+        for k in range(6):
+            L.c.ellipse([x - 14, 640 + k * 34, x + 14, 680 + k * 34], outline=LINE + (255,), width=4)
+    L.neon_ellipse([515, 560, 565, 630], (255, 160, 60), 4)
+
+
+def sc_stocks(L, r):
+    """Колодки: доска с отверстиями для головы и рук на столбе."""
+    L.line([(540, 760), (540, FLOOR_Y)], LINE, 12)
+    L.neon_rect([180, 640, 900, 780], RED, 5, 10)
+    for x, rr in ((330, 40), (540, 70), (750, 40)):
+        L.c.ellipse([x - rr, 710 - rr, x + rr, 710 + rr], outline=LINE + (255,), width=5)
+
+
+def sc_cage(L, r):
+    """Подвесная клетка на цепи."""
+    L.line([(540, 0), (540, 360)], LINE, 6)
+    L.neon_ellipse([300, 340, 780, 460], RED, 4)
+    for x in range(310, 790, 60):
+        L.line([(x, 400), (x + (540 - x) * 0.06, 1380)], LINE, 5)
+    L.neon_ellipse([320, 1320, 760, 1440], RED, 4)
+
+
+def sc_wheel(L, r):
+    """Большое колесо со спицами."""
+    L.neon_ellipse([140, 440, 940, 1240], RED, 6)
+    L.neon_ellipse([480, 780, 600, 900], RED, 4)
+    for a in range(0, 360, 30):
+        L.line([(540, 840), (540 + 400 * math.cos(math.radians(a)), 840 + 400 * math.sin(math.radians(a)))], LINE, 4)
+    L.line([(540, 1240), (540, FLOOR_Y)], LINE, 12)
+
+
+def sc_water(L, r):
+    """Капающая вода сверху, бадья."""
+    L.neon_rect([380, 140, 700, 260], BLUE, 4, 10)
+    for k in range(5):
+        y = 320 + k * 120
+        L.c.ellipse([532, y, 548, y + 26], fill=(150, 200, 255, 220))
+    L.rect([300, 1280, 780, 1460], LINE, 6, 20, fill=(20, 30, 40, 255))
+    L.neon_line([(300, 1300), (780, 1300)], BLUE, 4)
+
+
+SCENES.update({"chair": sc_chair, "rack": sc_rack, "cell": sc_cell, "dungeon": sc_dungeon, "stocks": sc_stocks,
+               "cage": sc_cage, "wheel": sc_wheel, "water": sc_water})
+
+
 def scene_image(name, seed):
     r = random.Random(seed)
-    slats = name in ("room", "lab", "crowd")
+    slats = name in ("room", "lab", "crowd", "chair", "cell", "rack", "wheel", "water")
     img = background(r, floor=name not in ("space", "ocean", "plane"), spot=name != "space", slats=slats,
                      tint=(10, 30, 90) if name in ("space", "ocean") else DEEP)
     L = Layers()
@@ -215,14 +302,14 @@ def scene_image(name, seed):
 
 # ======================================================================== рентгеновская фигура
 
-def xray(d, cx, floor, h, t, eyes="white", phase=0.0, look=0.0, arms_up=0.0, alpha=255, lean=0.0):
+def xray(d, cx, floor, h, t, eyes="white", phase=0.0, look=0.0, arms_up=0.0, alpha=255, lean=0.0, legs=1.0, mouth="smile"):
     """Чёрный силуэт с белым контуром, видны позвоночник и рёбра. eyes: white | red."""
     s = h / 900
     br = math.sin(t * 2.2 + phase) * 5 * s
     lw = max(2, int(5 * s))
     out = LINE + (alpha,)
     fill = BODY + (alpha,)
-    hip = floor - 380 * s
+    hip = floor - 380 * s * legs
     sh = hip - 330 * s + br
     hw = 132 * s
     # ноги
@@ -230,9 +317,10 @@ def xray(d, cx, floor, h, t, eyes="white", phase=0.0, look=0.0, arms_up=0.0, alp
         x0 = cx + k * 56 * s
         d.rounded_rectangle([x0 - 40 * s, hip - 20 * s, x0 + 40 * s, floor], int(26 * s), fill=fill, outline=out,
                             width=lw)
-        d.line([(x0, hip + 10 * s), (x0, floor - 200 * s)], fill=out, width=lw)
-        d.line([(x0, floor - 180 * s), (x0, floor - 20 * s)], fill=out, width=lw)
-        d.ellipse([x0 - 16 * s, floor - 205 * s, x0 + 16 * s, floor - 175 * s], outline=out, width=lw)
+        knee = hip + (floor - hip) * 0.5
+        d.line([(x0, hip + 10 * s), (x0, knee - 12 * s)], fill=out, width=lw)
+        d.line([(x0, knee + 12 * s), (x0, floor - 20 * s)], fill=out, width=lw)
+        d.ellipse([x0 - 16 * s, knee - 15 * s, x0 + 16 * s, knee + 15 * s], outline=out, width=lw)
     # руки (за торсом): угол от «вниз», arms_up=1 → руки подняты
     for k in (-1, 1):
         ax, ay = cx + k * (hw - 6 * s), sh + 40 * s
@@ -275,7 +363,14 @@ def xray(d, cx, floor, h, t, eyes="white", phase=0.0, look=0.0, arms_up=0.0, alp
             d.line([(x - 13 * s, y), (x + 13 * s, y)], fill=out, width=lw)
         else:
             d.ellipse([x - 13 * s, y - 17 * s, x + 13 * s, y + 17 * s], fill=(255, 255, 255, alpha))
-    d.arc([hx - 30 * s, hy + 18 * s, hx + 30 * s, hy + 52 * s], 20, 160, fill=out, width=lw)
+    if mouth == "scream":
+        d.ellipse([hx - 20 * s, hy + 22 * s, hx + 20 * s, hy + 62 * s], fill=(0, 0, 0, alpha), outline=out, width=lw)
+    elif mouth == "flat":
+        d.line([(hx - 24 * s, hy + 40 * s), (hx + 24 * s, hy + 40 * s)], fill=out, width=lw)
+    elif mouth == "sad":
+        d.arc([hx - 28 * s, hy + 34 * s, hx + 28 * s, hy + 66 * s], 200, 340, fill=out, width=lw)
+    else:
+        d.arc([hx - 30 * s, hy + 18 * s, hx + 30 * s, hy + 52 * s], 20, 160, fill=out, width=lw)
     return (hx, hy, hr)
 
 
@@ -355,3 +450,19 @@ def stamp(d, text, t0, t, cx=W / 2, cy=980):
     td.text((20 + w / 2, 20 + hgt / 2), text, font=f, fill=RED + (int(255 * k),), anchor="mm")
     tmp = tmp.rotate(-12, expand=True, resample=Image.BICUBIC)
     return tmp, (int(cx - tmp.width / 2), int(cy - tmp.height / 2))
+
+
+def figure(img, pose, cx, floor, h, t, eyes="white", phase=0.0, look=0.0, arms_up=0.0, mouth="flat"):
+    """Фигура в позе: stand | sit | lie. Возвращает центр головы в координатах кадра."""
+    if pose == "lie":
+        tmp = Image.new("RGBA", (int(h * 1.25), int(h * 1.25)), (0, 0, 0, 0))
+        td = ImageDraw.Draw(tmp)
+        xray(td, tmp.width / 2, tmp.height - 10, h, t, eyes, phase, look, arms_up=1.0, mouth=mouth)
+        rot = tmp.rotate(90, expand=True, resample=Image.BICUBIC)
+        x0, y0 = int(cx - rot.width / 2), int(floor - rot.height / 2 - 60)
+        img.alpha_composite(rot, (x0, y0))
+        return (x0 + 60, y0 + rot.height / 2)
+    d = ImageDraw.Draw(img, "RGBA")
+    if pose == "sit":
+        return xray(d, cx, floor, h, t, eyes, phase, look, arms_up, legs=0.6, mouth=mouth)
+    return xray(d, cx, floor, h, t, eyes, phase, look, arms_up, mouth=mouth)
