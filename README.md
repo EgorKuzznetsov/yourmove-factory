@@ -90,6 +90,7 @@ aistudio.google.com → **Get API key** → GitHub Secret `GEMINI_API_KEY`. Ко
 | Только посмотреть ролик | Run workflow → mode: `preview` |
 | Свой сценарий | добавь объект в `stories/stories.json` (поля как у остальных) |
 | Голос | `config.json` → `voice`: `en-US-AndrewNeural` (по умолч.), `en-US-ChristopherNeural`, `en-US-GuyNeural`, `en-US-BrianNeural`, женские: `en-US-AvaNeural`, `en-US-AriaNeural` |
+| Стиль субтитров | `config.json` → `subtitleStyle`: `clean` (сейчас), `box` (плашка), `pill` (жёлтая подсветка) |
 | Скорость речи | `config.json` → `rate`, например `+8%` |
 | Время публикации | `config.json` → `times` (и cron в `produce.yml`, в UTC) |
 | История | `state/history.json` |

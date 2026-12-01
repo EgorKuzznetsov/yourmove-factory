@@ -25,5 +25,6 @@
   ],
   "autoApprove": true,
   "minQueue": 6,
-  "refillBatch": 10
+  "refillBatch": 10,
+  "subtitleStyle": "clean"
 }

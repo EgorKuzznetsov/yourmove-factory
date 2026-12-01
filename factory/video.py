@@ -126,14 +126,14 @@ def pill(d, cx, cy, s, size, bg, fg=(255, 255, 255), alpha=255, padx=34, pady=18
     txt(d, (cx, cy + 2), s, size, "black", fg, alpha)
 
 
-def chunks(words, max_w, size):
+def chunks(words, max_w, size, max_words=4):
     """Слова → строки субтитров по 1–4 слова (по ширине)."""
-    f = font(size, "black")
+    f = font(size, "extrabold")
     out, cur = [], []
     for w in words:
         test = " ".join(x["w"] for x in cur + [w])
         end_sentence = cur and cur[-1]["w"][-1:] in ".?!:"
-        if cur and (f.getlength(test) > max_w or len(cur) >= 4 or end_sentence):
+        if cur and (f.getlength(test) > max_w or len(cur) >= max_words or end_sentence):
             out.append(cur)
             cur = []
         cur.append(w)
@@ -142,29 +142,64 @@ def chunks(words, max_w, size):
     return out
 
 
-def subtitles(d, seg, t, y=1560, size=74):
-    if not seg["words"]:
-        return
-    groups = seg.setdefault("_groups", chunks(seg["words"], 900, size))
+SUB_STYLE = "clean"  # задаётся из config.json → subtitleStyle: box | pill | clean
+
+
+def _sub_group(seg, t, max_w, size, max_words):
+    key = f"_groups_{size}_{max_words}"
+    if key not in seg:
+        seg[key] = chunks(seg["words"], max_w, size, max_words)
     cur = None
-    for g in groups:
+    for g in seg[key]:
         if t >= g[0]["t"] - 0.05:
             cur = g
     if cur is None or t > cur[-1]["t"] + cur[-1]["d"] + 0.9:
+        return None
+    return cur
+
+
+def subtitles(d, seg, t, y=1420, size=None):
+    """Субтитры. Три стиля: box (плашка), pill (жёлтая подсветка слова), clean (тонкая обводка)."""
+    if not seg["words"]:
         return
-    f = font(size, "black")
+    style = SUB_STYLE
+    size = size or {"box": 52, "pill": 54, "clean": 50}.get(style, 52)
+    max_words = 5 if style == "clean" else 4
+    cur = _sub_group(seg, t, 860, size, max_words)
+    if not cur:
+        return
+    f = font(size, "extrabold")
     words = [w["w"] for w in cur]
-    space = f.getlength(" ") + 18
-    total = sum(f.getlength(w) for w in words) + space * (len(words) - 1)
-    x = W / 2 - total / 2
-    k = ease_back(prog(t, cur[0]["t"] - 0.05, 0.18))
-    for w, s in zip(cur, words):
-        active = w["t"] <= t < w["t"] + max(w["d"], 0.12) + 0.08
-        col = YELLOW if active else (255, 255, 255)
-        sz = size * (1.08 if active else 1.0) * (0.85 + 0.15 * k)
-        wl = f.getlength(s)
-        txt(d, (x + wl / 2, y), s, sz, "black", col, 255, stroke=7)
-        x += wl + space
+    gap = size * 0.42
+    widths = [f.getlength(w) for w in words]
+    total = sum(widths) + gap * (len(words) - 1)
+    x0 = W / 2 - total / 2
+    k = ease_out(prog(t, cur[0]["t"] - 0.05, 0.16))
+    yy = y + (1 - k) * 14
+    alpha = int(255 * k)
+    if style == "box":
+        pad_x, pad_y = 34, 22
+        d.rounded_rectangle([x0 - pad_x, yy - size / 2 - pad_y, x0 + total + pad_x, yy + size / 2 + pad_y],
+                            radius=22, fill=(0, 0, 0, int(150 * k)))
+    # подсвечиваем ровно одно слово — последнее начавшееся
+    act = max([i for i, w in enumerate(cur) if w["t"] <= t] or [-1])
+    if act >= 0 and t > cur[act]["t"] + max(cur[act]["d"], 0.15) + 0.35:
+        act = -1
+    x = x0
+    for i, (w, s, wl) in enumerate(zip(cur, words, widths)):
+        active = i == act
+        cx = x + wl / 2
+        if style == "pill":
+            if active:
+                d.rounded_rectangle([x - 12, yy - size / 2 - 10, x + wl + 12, yy + size / 2 + 12],
+                                    radius=14, fill=YELLOW + (alpha,))
+            txt(d, (cx, yy), s, size, "extrabold", (20, 20, 20) if active else (255, 255, 255), alpha,
+                stroke=0 if active else 5)
+        elif style == "clean":
+            txt(d, (cx, yy), s, size, "extrabold", YELLOW if active else (255, 255, 255), alpha, stroke=4)
+        else:  # box
+            txt(d, (cx, yy), s, size, "extrabold", YELLOW if active else (255, 255, 255), alpha)
+        x += wl + gap
 
 
 def header(d, story, t):
@@ -304,7 +339,7 @@ class Renderer:
             pulse = 1 + 0.06 * math.sin(lt * 8)
             pill(d, W / 2, 1560, "COMMENT A OR B", int(58 * pulse), YELLOW, (20, 20, 20))
         else:
-            subtitles(d, seg, t, y=1600, size=66)
+            subtitles(d, seg, t, y=1620)
 
     def outcome(self, d, seg, t, lt, lab, col):
         kk = ease_back(prog(lt, 0.1, 0.35))
@@ -346,6 +381,8 @@ def render(story, cfg, out_path, cover_path=None, preview_every=None, seed=None)
     tmp = os.path.dirname(os.path.abspath(out_path))
     os.makedirs(tmp, exist_ok=True)
     seed = seed if seed is not None else sum(map(ord, story["id"]))
+    global SUB_STYLE
+    SUB_STYLE = cfg.get("subtitleStyle", "box")
     segs, total = plan(story, cfg, tmp)
     wav = out_path[:-4] + ".wav"
     build_audio(segs, total, wav, seed, story.get("twist", "b"))
@@ -379,6 +416,8 @@ def render(story, cfg, out_path, cover_path=None, preview_every=None, seed=None)
 
 def preview(story, cfg, times, out_dir, seed=None):
     """Отдельные кадры без кодирования видео (для проверки дизайна)."""
+    global SUB_STYLE
+    SUB_STYLE = cfg.get("subtitleStyle", "box")
     seed = seed if seed is not None else sum(map(ord, story["id"]))
     segs, total = plan(story, cfg, out_dir)
     r = Renderer(story, segs, total, seed)
