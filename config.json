@@ -26,5 +26,10 @@
   "autoApprove": true,
   "minQueue": 6,
   "refillBatch": 10,
-  "subtitleStyle": "clean"
+  "subtitleStyle": "clean",
+  "longform": {
+    "weekday": 6,
+    "time": "14:00"
+  },
+  "longRate": "+0%"
 }

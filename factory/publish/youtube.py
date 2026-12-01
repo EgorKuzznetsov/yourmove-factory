@@ -21,7 +21,7 @@ def access_token():
     return None
 
 
-def upload(path, meta, token, privacy="public", category="24"):
+def upload(path, meta, token, privacy="public", category="24", short=True):
     size = os.path.getsize(path)
     body = {
         "snippet": {"title": meta["title"][:100], "description": meta["description"][:4900],
@@ -42,7 +42,7 @@ def upload(path, meta, token, privacy="public", category="24"):
         res = json.loads(res)
     vid = res["id"]
     real_privacy = res.get("status", {}).get("privacyStatus", privacy)
-    out = {"id": vid, "url": f"https://youtube.com/shorts/{vid}", "privacy": real_privacy, "status": "published"}
+    out = {"id": vid, "url": f"https://youtube.com/{'shorts/' if short else 'watch?v='}{vid}", "privacy": real_privacy, "status": "published"}
     # обложка не ставится: для Shorts YouTube берёт кадр сам
     if privacy == "public" and real_privacy != "public":
         out["status"] = "locked_private"
@@ -62,3 +62,16 @@ def stats(ids, token):
                              "comments": int(s.get("commentCount", 0)),
                              "privacy": it.get("status", {}).get("privacyStatus")}
     return out
+
+
+def set_thumbnail(video_id, path, token):
+    """Своя обложка (для длинных видео). Требует подтверждённого телефоном канала — иначе просто пропускаем."""
+    with open(path, "rb") as f:
+        data = f.read()
+    try:
+        request("POST", f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={video_id}",
+                raw=data, headers={"Authorization": "Bearer " + token, "Content-Type": "image/jpeg"})
+        return True
+    except Exception as e:
+        print("⚠️  обложка не установлена:", str(e)[:200])
+        return False

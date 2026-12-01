@@ -1,0 +1,63 @@
+name: longform
+# Раз в неделю (воскресенье, 14:00 по Берлину): Gemini пишет цельную историю на ~10 минут →
+# озвучка → горизонтальное видео 16:9 с главами → YouTube + обложка и лёгкая копия в Telegram.
+# Вручную: Actions → longform → Run workflow (preview = только в Telegram, produce = на YouTube).
+on:
+  workflow_dispatch:
+    inputs:
+      mode: { description: "preview = только Telegram, produce = на YouTube", default: "preview" }
+  schedule:
+    - cron: "0 12,13 * * 0"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: longform
+  cancel-in-progress: false
+
+jobs:
+  longform:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - name: Зависимости
+        run: |
+          pip install -r requirements.txt
+          which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+      - name: История → видео → публикация
+        env:
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            python -m factory.longform produce --scheduled
+          else
+            python -m factory.longform ${{ github.event.inputs.mode || 'preview' }}
+          fi
+      - name: Сохранить видео (7 дней)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: longform
+          path: |
+            out/long.mp4
+            out/long_thumb.jpg
+          retention-days: 7
+          if-no-files-found: ignore
+      - name: Сохранить историю
+        if: always()
+        run: |
+          git config user.name "factory-bot"
+          git config user.email "factory-bot@users.noreply.github.com"
+          git add state
+          git diff --cached --quiet && exit 0
+          git commit -m "longform: ${{ github.run_id }}"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
