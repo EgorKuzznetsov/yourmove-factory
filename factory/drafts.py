@@ -57,7 +57,16 @@ def ask_gemini(n, titles):
         tried.add(model)
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}"
         try:
-            res, _ = request("POST", url, data=body)
+            for attempt in range(4):  # 503/429 = сервер перегружен → ждём и повторяем
+                try:
+                    res, _ = request("POST", url, data=body)
+                    break
+                except Exception as e:
+                    if attempt < 3 and re.search(r"HTTP (503|429|500)", str(e)):
+                        print(f"⏳ Gemini {model} занят, повтор через {15 * (attempt + 1)} с")
+                        time.sleep(15 * (attempt + 1))
+                        continue
+                    raise
         except Exception as e:  # модель устарела → берём ту, что советует Google
             last = e
             hint = re.search(r"use models/([\w.\-]+)", str(e))
