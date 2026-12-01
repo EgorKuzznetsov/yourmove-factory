@@ -1,6 +1,6 @@
 # 🎬 YOUR MOVE: автономная фабрика YouTube Shorts
 
-Каждый день в **18:00 по Берлину** фабрика сама берёт следующий сценарий, **озвучивает его нейронным голосом**, рисует 2D-ролик «What would you choose?» (1080×1920, 40–55 с) с субтитрами по словам, публикует в **YouTube Shorts** и присылает тебе копию в Telegram (для TikTok). Компьютер не нужен, всё настраивается с iPhone.
+Каждый день в **11:30 и 17:30 по Берлину** фабрика сама берёт следующий сценарий, **озвучивает его нейронным голосом**, рисует 2D-ролик «What would you choose?» (1080×1920, 40–55 с) с субтитрами по словам, публикует в **YouTube Shorts** и присылает тебе копию в Telegram (для TikTok). Компьютер не нужен, всё настраивается с iPhone.
 
 ```
 GitHub Actions (бесплатно)
@@ -15,7 +15,7 @@ GitHub Actions (бесплатно)
 
 | | |
 |---|---|
-| **14 сценариев** | готовы в `stories/stories.json`, хватит на 2 недели |
+| **14 сценариев** | готовы в `stories/stories.json`, хватит на неделю (2 ролика в день) |
 | **Озвучка** | бесплатно, ключ не нужен. Голос задаётся в `config.json` (`voice`), если он недоступен, фабрика берёт запасной |
 | **12 локаций** | night, elevator, white, cafe, train, room, house, office, park, classroom, mirror, space |
 | **Структура ролика** | крючок → завязка → экран A/B с таймером → исход A → исход B (поворот со вспышкой) → «Comment A or B» |
@@ -72,7 +72,7 @@ GitHub Actions: ~3 мин на ролик + короткие проверки о
 
 ## Шаг 5 (по желанию). Новые сценарии через Gemini
 
-aistudio.google.com → **Get API key** → GitHub Secret `GEMINI_API_KEY`. Каждое воскресенье придут 7 черновиков. **Ответь на сообщение** с черновиком:
+aistudio.google.com → **Get API key** → GitHub Secret `GEMINI_API_KEY`. Каждое воскресенье придут 14 черновиков. **Ответь на сообщение** с черновиком:
 
 - `+` → в очередь публикаций
 - `-` → удалить
@@ -92,7 +92,7 @@ aistudio.google.com → **Get API key** → GitHub Secret `GEMINI_API_KEY`. Ка
 | Свой сценарий | добавь объект в `stories/stories.json` (поля как у остальных) |
 | Голос | `config.json` → `voice`: `en-US-AndrewNeural` (по умолч.), `en-US-ChristopherNeural`, `en-US-GuyNeural`, `en-US-BrianNeural`, женские: `en-US-AvaNeural`, `en-US-AriaNeural` |
 | Скорость речи | `config.json` → `rate`, например `+8%` |
-| Время публикации | `config.json` → `time` (и cron в `produce.yml`, в UTC) |
+| Время публикации | `config.json` → `times` (и cron в `produce.yml`, в UTC) |
 | История | `state/history.json` |
 
 ## Важно для монетизации

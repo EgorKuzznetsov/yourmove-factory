@@ -1,11 +1,26 @@
 {
   "brand": "YOUR MOVE",
   "timezone": "Europe/Berlin",
-  "time": "18:00",
   "voice": "en-US-AndrewNeural",
   "rate": "+4%",
   "thinkSeconds": 4,
-  "hashtags": ["#whatwouldyoudo", "#choice", "#story", "#animation", "#shorts"],
-  "youtube": {"privacy": "public", "category": "24"},
-  "publish": {"youtube": true, "telegram": true}
+  "hashtags": [
+    "#whatwouldyoudo",
+    "#choice",
+    "#story",
+    "#animation",
+    "#shorts"
+  ],
+  "youtube": {
+    "privacy": "public",
+    "category": "24"
+  },
+  "publish": {
+    "youtube": true,
+    "telegram": true
+  },
+  "times": [
+    "11:30",
+    "17:30"
+  ]
 }

@@ -1,9 +1,9 @@
 name: drafts
-# Каждое воскресенье Gemini пишет 7 новых сценариев → они приходят тебе в Telegram на одобрение.
+# Каждое воскресенье Gemini пишет 14 новых сценариев → они приходят тебе в Telegram на одобрение.
 on:
   workflow_dispatch:
     inputs:
-      n: { description: "Сколько черновиков", default: "7" }
+      n: { description: "Сколько черновиков", default: "14" }
   schedule:
     - cron: "17 9 * * 0"
 
@@ -26,7 +26,7 @@ jobs:
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
           TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python -m factory.main drafts --n ${{ github.event.inputs.n || '7' }}
+        run: python -m factory.main drafts --n ${{ github.event.inputs.n || '14' }}
       - run: |
           git config user.name "factory-bot"
           git config user.email "factory-bot@users.noreply.github.com"

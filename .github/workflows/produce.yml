@@ -1,5 +1,5 @@
 name: produce
-# Каждый день в 18:00 по Берлину: следующий сценарий → озвучка → видео → YouTube Shorts + копия в Telegram.
+# Каждый день в 11:30 и 17:30 по Берлину: следующий сценарий → озвучка → видео → YouTube Shorts + копия в Telegram.
 # Вручную: Actions → produce → Run workflow (можно указать id сценария, например s05).
 on:
   workflow_dispatch:
@@ -7,8 +7,9 @@ on:
       story: { description: "id сценария (пусто = следующий по очереди)", default: "" }
       mode: { description: "publish = на YouTube, preview = только в Telegram", default: "publish" }
   schedule:
-    # 16:00 и 17:00 UTC = 18:00 по Берлину летом / зимой. Лишний запуск фабрика пропускает сама.
-    - cron: "0 16,17 * * *"
+    # 9:30/10:30 и 15:30/16:30 UTC = 11:30 и 17:30 по Берлину летом / зимой.
+    # Лишние запуски фабрика пропускает сама (один ролик на слот).
+    - cron: "30 9,10,15,16 * * *"
 
 permissions:
   contents: write

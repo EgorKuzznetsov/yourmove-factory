@@ -32,15 +32,26 @@ def summary(text):
 
 
 def due_today(cfg):
-    """Для расписания: GitHub запускает дважды (16 и 17 UTC), публикуем один раз в день после 18:00 Берлина."""
+    """Для расписания: публикуем в каждом слоте из config.json → times (по Берлину), один раз на слот.
+    GitHub запускает с запасом (летнее/зимнее время), лишние запуски пропускаются."""
     from datetime import datetime
     from zoneinfo import ZoneInfo
     now = datetime.now(ZoneInfo(cfg.get("timezone", "Europe/Berlin")))
-    hh, mm = map(int, cfg.get("time", "18:00").split(":"))
-    if now.hour * 60 + now.minute < hh * 60 + mm - 10:
-        return False
     today = now.strftime("%Y-%m-%d")
-    return not any(h.get("time", "").startswith(today) for h in bank.history())
+    mins = now.hour * 60 + now.minute
+    slots = [t for t in cfg.get("times", [cfg.get("time", "18:00")])]
+    started = [t for t in slots if int(t[:2]) * 60 + int(t[3:]) - 10 <= mins]
+    if not started:
+        return False
+    slot = max(started)  # последний начавшийся слот сегодня
+    done = [h for h in bank.history() if h.get("time", "").startswith(today)
+            and h.get("status") in ("published", "locked_private") and h["time"][11:16] >= _minus10(slot)]
+    return not done
+
+
+def _minus10(hhmm):
+    m = int(hhmm[:2]) * 60 + int(hhmm[3:]) - 10
+    return f"{m // 60:02d}:{m % 60:02d}"
 
 
 def produce(story_id=None, publish=True, scheduled=False):
@@ -103,7 +114,7 @@ def produce(story_id=None, publish=True, scheduled=False):
         h.append(entry)
         bank.save(bank.HISTORY, h)
     left = bank.remaining()
-    if publish and left <= 3:
+    if publish and left <= 4:
         telegram.send_text(f"📉 YOUR MOVE: в запасе {left} сценария(ев). Одобри черновики ответом «+».")
 
 
