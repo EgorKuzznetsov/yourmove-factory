@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "story": "s01",
+    "title": "The Envelope",
+    "time": "2026-12-01 20:15",
+    "duration": 50.9,
+    "status": "telegram_only"
+  }
+]
