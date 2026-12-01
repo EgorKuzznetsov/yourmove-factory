@@ -1,1 +1,944 @@
-[]
+[
+  {
+    "topic": "The Rack, Tower of London, 1590s",
+    "title": "The Rack",
+    "yt_title": "What did it feel like to be stretched on the rack? ⛓️",
+    "beats": [
+      {
+        "text": "The wooden levers turn and the ropes pull tight.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "rack",
+        "others": 2,
+        "fx": "shake",
+        "red": [
+          "p",
+          "u",
+          "l"
+        ]
+      },
+      {
+        "text": "You are locked beneath the Thames inside a chilling white dungeon.",
+        "visual": "card",
+        "card": "1592",
+        "sub": "TOWER OF LONDON",
+        "scene": "dungeon",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "d",
+          "u",
+          "n"
+        ]
+      },
+      {
+        "text": "Guards drag you across wet stone because you refused to renounce your faith.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "dungeon",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "r",
+          "e",
+          "f"
+        ]
+      },
+      {
+        "text": "They pin your wrists and ankles to the thick wooden frame.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "rack",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "w",
+          "o",
+          "o"
+        ]
+      },
+      {
+        "text": "The heavy oak wheel turns and iron ratchets click into place.",
+        "visual": "timer",
+        "card": "CLICK 1",
+        "sub": "TENSION APPLIED",
+        "scene": "rack",
+        "others": 2,
+        "fx": "shake",
+        "red": [
+          "c",
+          "l",
+          "i"
+        ]
+      },
+      {
+        "text": "Your toes barely touch the wood as your limbs stretch apart.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "rack",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "s",
+          "t",
+          "r"
+        ]
+      },
+      {
+        "text": "Every breath becomes shallow because your ribs cannot expand under the tension.",
+        "visual": "timer",
+        "card": "CLICK 3",
+        "sub": "MAXIMUM STRAIN",
+        "scene": "rack",
+        "others": 2,
+        "fx": "shake",
+        "red": [
+          "t",
+          "e",
+          "n"
+        ]
+      },
+      {
+        "text": "The clerk leans close and whispers names for you to confess.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "dungeon",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "c",
+          "o",
+          "n"
+        ]
+      },
+      {
+        "text": "You hang motionless in the damp silence between each slow turn.",
+        "visual": "timer",
+        "card": "2 HOURS",
+        "sub": "HANGING SILENT",
+        "scene": "rack",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "s",
+          "i",
+          "l"
+        ]
+      },
+      {
+        "text": "The interrogator signs your confession sheet with cold black ink.",
+        "visual": "stamp",
+        "card": "GUILTY",
+        "sub": "",
+        "scene": "dungeon",
+        "others": 2,
+        "fx": "flash",
+        "red": [
+          "c",
+          "o",
+          "n"
+        ]
+      },
+      {
+        "text": "English law strictly forbade torture without a direct warrant from the monarch.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "dungeon",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "f",
+          "o",
+          "r"
+        ]
+      }
+    ],
+    "end": "Could you have stayed silent?",
+    "id": "f1201213101",
+    "series": "WHAT DID IT FEEL LIKE?"
+  },
+  {
+    "topic": "Keelhauling, Dutch Navy, 1670s",
+    "title": "Keelhauling",
+    "yt_title": "What did it feel like to be keelhauled at sea? ⚓",
+    "beats": [
+      {
+        "text": "Icy saltwater hits your face as ropes yank downward.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "ocean",
+        "others": 2,
+        "fx": "shake",
+        "red": [
+          "y",
+          "a",
+          "n"
+        ]
+      },
+      {
+        "text": "You are standing barefoot on the rolling wooden deck of a frigate.",
+        "visual": "card",
+        "card": "1675",
+        "sub": "DUTCH WARSHIP",
+        "scene": "ship",
+        "others": 3,
+        "fx": "none",
+        "red": [
+          "f",
+          "r",
+          "i"
+        ]
+      },
+      {
+        "text": "A military court found you guilty of sleeping during midnight guard duty.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "ship",
+        "others": 3,
+        "fx": "none",
+        "red": [
+          "g",
+          "u",
+          "i"
+        ]
+      },
+      {
+        "text": "They tie a heavy lead weight around your lower legs.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "ship",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "l",
+          "e",
+          "a"
+        ]
+      },
+      {
+        "text": "A thick hemp rope wraps beneath your armpits and across your chest.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "ship",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "h",
+          "e",
+          "m"
+        ]
+      },
+      {
+        "text": "The entire crew gathers along the railing in absolute dead silence.",
+        "visual": "crowd",
+        "card": "",
+        "sub": "",
+        "scene": "ship",
+        "others": 3,
+        "fx": "none",
+        "red": [
+          "d",
+          "e",
+          "a"
+        ]
+      },
+      {
+        "text": "You plunge overboard into the dark foaming ocean beside the hull.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "ocean",
+        "others": 0,
+        "fx": "shake",
+        "red": [
+          "p",
+          "l",
+          "u"
+        ]
+      },
+      {
+        "text": "Sailors pull you underneath the keel through thousands of razor sharp barnacles.",
+        "visual": "timer",
+        "card": "30 SECONDS",
+        "sub": "UNDER HULL",
+        "scene": "ocean",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "b",
+          "a",
+          "r"
+        ]
+      },
+      {
+        "text": "The ocean is pitch black as the wooden ship groans above you.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "ocean",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "p",
+          "i",
+          "t"
+        ]
+      },
+      {
+        "text": "Your lungs burn fiercely as the seconds tick away under water.",
+        "visual": "timer",
+        "card": "1 MINUTE",
+        "sub": "OUT OF AIR",
+        "scene": "ocean",
+        "others": 0,
+        "fx": "shake",
+        "red": [
+          "b",
+          "u",
+          "r"
+        ]
+      },
+      {
+        "text": "Hands grab your shirt and drag your gasping body back on deck.",
+        "visual": "stamp",
+        "card": "SURVIVED",
+        "sub": "",
+        "scene": "ship",
+        "others": 3,
+        "fx": "flash",
+        "red": [
+          "g",
+          "a",
+          "s"
+        ]
+      },
+      {
+        "text": "The Dutch navy officially used this punishment for over three hundred years.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "ship",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "t",
+          "h",
+          "r"
+        ]
+      }
+    ],
+    "end": "Could you hold your breath that long?",
+    "id": "f1201213102",
+    "series": "WHAT DID IT FEEL LIKE?"
+  },
+  {
+    "topic": "The Pillory, London, 1700s",
+    "title": "The Pillory",
+    "yt_title": "What did it feel like in a London pillory? 🪓",
+    "beats": [
+      {
+        "text": "A rotten cabbage explodes against your wooden collar.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "stocks",
+        "others": 1,
+        "fx": "shake",
+        "red": [
+          "e",
+          "x",
+          "p"
+        ]
+      },
+      {
+        "text": "You stand trapped upon a raised platform in the middle of town.",
+        "visual": "card",
+        "card": "1703",
+        "sub": "LONDON MARKET",
+        "scene": "street",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "t",
+          "r",
+          "a"
+        ]
+      },
+      {
+        "text": "Two hinged wooden boards lock your neck and both hands completely flat.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "stocks",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "w",
+          "o",
+          "o"
+        ]
+      },
+      {
+        "text": "You cannot scratch an itch or wipe your eyes for six hours.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "street",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "s",
+          "i",
+          "x"
+        ]
+      },
+      {
+        "text": "Hundreds of angry Londoners gather to scream insults and throw rotten garbage.",
+        "visual": "crowd",
+        "card": "",
+        "sub": "",
+        "scene": "crowd",
+        "others": 3,
+        "fx": "none",
+        "red": [
+          "s",
+          "c",
+          "r"
+        ]
+      },
+      {
+        "text": "Rotten eggs, dead cats, and paving stones fly through the summer air.",
+        "visual": "timer",
+        "card": "HOUR 2",
+        "sub": "MOB ATTACK",
+        "scene": "street",
+        "others": 2,
+        "fx": "shake",
+        "red": [
+          "s",
+          "t",
+          "o"
+        ]
+      },
+      {
+        "text": "You must duck your head down inside the wood to survive.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "stocks",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "s",
+          "u",
+          "r"
+        ]
+      },
+      {
+        "text": "Your neck muscles lock up completely from holding the bent position.",
+        "visual": "timer",
+        "card": "HOUR 6",
+        "sub": "TIME EXPIRED",
+        "scene": "stocks",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "m",
+          "u",
+          "s"
+        ]
+      },
+      {
+        "text": "The bailiff unlocks the heavy padlocks and lets the wood swing open.",
+        "visual": "stamp",
+        "card": "GUILTY",
+        "sub": "",
+        "scene": "street",
+        "others": 1,
+        "fx": "flash",
+        "red": [
+          "u",
+          "n",
+          "l"
+        ]
+      },
+      {
+        "text": "When author Daniel Defoe was pilloried, crowds threw fresh flowers instead of stones.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "crowd",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "f",
+          "r",
+          "e"
+        ]
+      }
+    ],
+    "end": "Would the crowd throw stones or flowers for you?",
+    "id": "f1201213103",
+    "series": "WHAT DID IT FEEL LIKE?"
+  },
+  {
+    "topic": "The Gibbet Cage, England, 1750s",
+    "title": "The Gibbet",
+    "yt_title": "What did it feel like inside a gibbet cage? 🦅",
+    "beats": [
+      {
+        "text": "Cold iron bars press tight against your cheek.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "cage",
+        "others": 0,
+        "fx": "lightning",
+        "red": [
+          "i",
+          "r",
+          "o"
+        ]
+      },
+      {
+        "text": "You are locked inside a human shaped cage of forged iron strips.",
+        "visual": "card",
+        "card": "1752",
+        "sub": "ENGLISH HIGHWAY",
+        "scene": "street",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "i",
+          "r",
+          "o"
+        ]
+      },
+      {
+        "text": "A hanging chain hoists the cage thirty feet into the stormy air.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "cage",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "t",
+          "h",
+          "i"
+        ]
+      },
+      {
+        "text": "Travelers stop along the busy post road to stare up at you.",
+        "visual": "crowd",
+        "card": "",
+        "sub": "",
+        "scene": "crowd",
+        "others": 3,
+        "fx": "none",
+        "red": [
+          "s",
+          "t",
+          "a"
+        ]
+      },
+      {
+        "text": "The black metal heats up like an oven in the baking sunlight.",
+        "visual": "timer",
+        "card": "DAY 2",
+        "sub": "HEAT EXPOSURE",
+        "scene": "cage",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "h",
+          "e",
+          "a"
+        ]
+      },
+      {
+        "text": "You cannot sit or kneel because the cage matches your exact height.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "cage",
+        "others": 0,
+        "fx": "shake",
+        "red": [
+          "c",
+          "a",
+          "n"
+        ]
+      },
+      {
+        "text": "The wind rocks the cage back and forth with loud metallic shrieks.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "cage",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "s",
+          "h",
+          "r"
+        ]
+      },
+      {
+        "text": "Flocks of hungry crows circle closer as your strength fades to nothing.",
+        "visual": "timer",
+        "card": "DAY 4",
+        "sub": "NO WATER",
+        "scene": "cage",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "c",
+          "r",
+          "o"
+        ]
+      },
+      {
+        "text": "Your name vanishes from court records as the seasons slowly pass.",
+        "visual": "stamp",
+        "card": "FORGOTTEN",
+        "sub": "",
+        "scene": "cage",
+        "others": 0,
+        "fx": "flash",
+        "red": [
+          "v",
+          "a",
+          "n"
+        ]
+      },
+      {
+        "text": "Gibbeting was designed so travelers would smell criminals miles before reaching town.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "street",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "m",
+          "i",
+          "l"
+        ]
+      }
+    ],
+    "end": "Could you survive standing for four days?",
+    "id": "f1201213104",
+    "series": "WHAT DID IT FEEL LIKE?"
+  },
+  {
+    "topic": "Alcatraz Solitary Confinement, The Hole, 1940s",
+    "title": "The Hole",
+    "yt_title": "What did it feel like in Alcatraz solitary? 🔒",
+    "beats": [
+      {
+        "text": "The massive steel door slams with a deafening boom.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 1,
+        "fx": "shake",
+        "red": [
+          "s",
+          "t",
+          "e"
+        ]
+      },
+      {
+        "text": "You are shoved inside Cell Block D into total pitch darkness.",
+        "visual": "card",
+        "card": "1942",
+        "sub": "ALCATRAZ ISLAND",
+        "scene": "cell",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "d",
+          "a",
+          "r"
+        ]
+      },
+      {
+        "text": "The guards strip your shoes and clothes before locking the outer hatch.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "l",
+          "o",
+          "c"
+        ]
+      },
+      {
+        "text": "There is no cot, no sink, only a cold concrete hole.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "c",
+          "o",
+          "n"
+        ]
+      },
+      {
+        "text": "You hold your hand before your face and see absolute nothingness.",
+        "visual": "timer",
+        "card": "DAY 3",
+        "sub": "TOTAL DARK",
+        "scene": "cell",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "n",
+          "o",
+          "t"
+        ]
+      },
+      {
+        "text": "You drop a button on the floor and search blindly to find it.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "b",
+          "u",
+          "t"
+        ]
+      },
+      {
+        "text": "Your mind invents strange whispering voices inside the steady ocean wind.",
+        "visual": "timer",
+        "card": "DAY 10",
+        "sub": "HALLUCINATE",
+        "scene": "cell",
+        "others": 0,
+        "fx": "shake",
+        "red": [
+          "v",
+          "o",
+          "i"
+        ]
+      },
+      {
+        "text": "A slit opens once a day to slide two slices of bread.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "b",
+          "r",
+          "e"
+        ]
+      },
+      {
+        "text": "The guard turns the heavy key and blinds you with sunlight.",
+        "visual": "stamp",
+        "card": "RELEASED",
+        "sub": "",
+        "scene": "cell",
+        "others": 2,
+        "fx": "flash",
+        "red": [
+          "s",
+          "u",
+          "n"
+        ]
+      },
+      {
+        "text": "Prisoners threw buttons into the dark and counted minutes searching to stay sane.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "s",
+          "t",
+          "a"
+        ]
+      }
+    ],
+    "end": "How many days in the dark before you broke?",
+    "id": "f1201213105",
+    "series": "WHAT DID IT FEEL LIKE?"
+  },
+  {
+    "topic": "The Iron Maiden, Nuremberg Myth, 1800s",
+    "title": "Iron Maiden",
+    "yt_title": "What did it feel like inside an iron maiden? 🩸",
+    "beats": [
+      {
+        "text": "The hollow iron door swings open with rusted creaks.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "dungeon",
+        "others": 1,
+        "fx": "shake",
+        "red": [
+          "i",
+          "r",
+          "o"
+        ]
+      },
+      {
+        "text": "Guards push you toward an upright metal casing carved like a woman.",
+        "visual": "card",
+        "card": "1857",
+        "sub": "NUREMBERG CASTLE",
+        "scene": "dungeon",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "m",
+          "e",
+          "t"
+        ]
+      },
+      {
+        "text": "Inside both heavy doors, dozens of thick iron spikes point directly inward.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "dungeon",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "i",
+          "r",
+          "o"
+        ]
+      },
+      {
+        "text": "They claim this ancient chamber has executed heretics for five hundred years.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "dungeon",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "f",
+          "i",
+          "v"
+        ]
+      },
+      {
+        "text": "A crowd watches from the shadows, waiting for the doors to shut.",
+        "visual": "crowd",
+        "card": "",
+        "sub": "",
+        "scene": "crowd",
+        "others": 3,
+        "fx": "none",
+        "red": [
+          "c",
+          "r",
+          "o"
+        ]
+      },
+      {
+        "text": "You stand completely frozen because any slight movement means touching cold iron.",
+        "visual": "timer",
+        "card": "ZERO ROOM",
+        "sub": "NO MOVEMENT",
+        "scene": "dungeon",
+        "others": 0,
+        "fx": "shake",
+        "red": [
+          "f",
+          "r",
+          "o"
+        ]
+      },
+      {
+        "text": "The iron face smiles coldly as the two heavy doors begin closing.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "dungeon",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "c",
+          "l",
+          "o"
+        ]
+      },
+      {
+        "text": "For generations, the world believed this horrific iron machine was real history.",
+        "visual": "timer",
+        "card": "100 YEARS",
+        "sub": "A DARK LEGEND",
+        "scene": "dungeon",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "r",
+          "e",
+          "a"
+        ]
+      },
+      {
+        "text": "Historians later proved the entire contraption was an elaborate Victorian hoax.",
+        "visual": "stamp",
+        "card": "MYTH",
+        "sub": "",
+        "scene": "dungeon",
+        "others": 1,
+        "fx": "flash",
+        "red": [
+          "h",
+          "o",
+          "a"
+        ]
+      },
+      {
+        "text": "Nineteenth century collectors built it out of scrap metal to sell museum tickets.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "room",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "m",
+          "u",
+          "s"
+        ]
+      }
+    ],
+    "end": "Did you think the iron maiden was real?",
+    "id": "f1201213106",
+    "series": "WHAT DID IT FEEL LIKE?"
+  }
+]
