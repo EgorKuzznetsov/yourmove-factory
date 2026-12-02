@@ -533,9 +533,6 @@ def main():
         sys.exit(1)
 
 
-if __name__ == "__main__":
-    main()
-
 
 def publish_saved(out_dir, yt_title=None, desc=None):
     """Публикует уже собранный ролик (out/long.mp4 + long_thumb.jpg + long_meta.json) без пересборки."""
@@ -567,3 +564,7 @@ def publish_saved(out_dir, yt_title=None, desc=None):
                        + ("🖼 Обложка установлена" if ok else "⚠️ Обложка не установлена: подтверди канал по телефону "
                           "(youtube.com/verify) и загрузи её вручную в YouTube Studio"))
     print("▶️", yt["url"])
+
+
+if __name__ == "__main__":
+    main()
