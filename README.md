@@ -21,6 +21,12 @@ GitHub Actions (бесплатно)
 
 Вручную: **Actions → longform → Run workflow** (`preview` = только в Telegram, `produce` = на YouTube). День/время: `config.json` → `longform`.
 
+## Сводка в Telegram (понедельник, 9:00)
+
+Подписчики и просмотры с приростом за неделю, Shorts против длинных, лучшие и слабые ролики недели, какие темы заходят, путь к монетизации. Вручную: **Actions → stats → Run workflow**.
+
+Удержание (% досмотра) и часы просмотра: включи **YouTube Analytics API** в Google Cloud и получи новый refresh token в OAuth Playground с тремя scope: `youtube.upload youtube.readonly yt-analytics.readonly` → обнови секрет `YT_REFRESH_TOKEN`.
+
 ## Что внутри
 
 | | |
