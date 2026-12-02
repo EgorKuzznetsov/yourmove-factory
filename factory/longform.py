@@ -479,6 +479,10 @@ def produce(publish=True, scheduled=False):
         segs, total, chapters = render(story, cfg, path, seed)
         thumbnail(story, thumb, seed)
     desc = description(story, chapters, cfg)
+    bank.save(os.path.join(OUT, "long_meta.json"), {
+        "title": story["title"], "yt_title": story["yt_title"][:100], "description": desc,
+        "minutes": round(total / 60, 1),
+        "tags": ["what would it feel like", "what if", "story", "animation", story["title"]]})
     print(f"🎬 «{story['title']}»: {total / 60:.1f} мин, {len(segs)} сцен, рендер {time.time() - t0:.0f} с")
     url = None
     if publish:
@@ -513,11 +517,16 @@ def produce(publish=True, scheduled=False):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["produce", "preview"])
+    ap.add_argument("cmd", choices=["produce", "preview", "publish-saved"])
+    ap.add_argument("--title", default="")
+    ap.add_argument("--desc", default="")
     ap.add_argument("--scheduled", action="store_true")
     a = ap.parse_args()
     try:
-        produce(publish=a.cmd == "produce", scheduled=a.scheduled)
+        if a.cmd == "publish-saved":
+            publish_saved(OUT, a.title or None, a.desc or None)
+        else:
+            produce(publish=a.cmd == "produce", scheduled=a.scheduled)
     except Exception as e:
         traceback.print_exc()
         telegram.send_text(f"❌ YOUR MOVE, длинное видео: {str(e)[:800]}")
@@ -526,3 +535,35 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+def publish_saved(out_dir, yt_title=None, desc=None):
+    """Публикует уже собранный ролик (out/long.mp4 + long_thumb.jpg + long_meta.json) без пересборки."""
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    meta = bank.load(os.path.join(out_dir, "long_meta.json"), {})
+    title = (yt_title or meta.get("yt_title") or "").strip()
+    if not title:
+        raise RuntimeError("Нет названия: укажи его в поле title при запуске")
+    body = (desc or meta.get("description") or "").strip()
+    body = body.replace("\\n", "\n")
+    if "#" not in body:
+        body += "\n\nWhat would it feel like? New stories every day. Subscribe to YOUR MOVE.\n\n" \
+                "#whatif #whatwoulditfeellike #story #animation #yourmove"
+    tok = youtube.access_token()
+    if not tok:
+        raise RuntimeError("YouTube не подключён")
+    yt = youtube.upload(os.path.join(out_dir, "long.mp4"),
+                        {"title": title[:100], "description": body,
+                         "tags": meta.get("tags", ["what would it feel like", "what if", "story", "animation"])},
+                        tok, "public", "24", short=False)
+    thumb = os.path.join(out_dir, "long_thumb.jpg")
+    ok = os.path.exists(thumb) and youtube.set_thumbnail(yt["id"], thumb, tok)
+    st = load_state()
+    st["published"].append({"date": datetime.now(ZoneInfo("Europe/Berlin")).strftime("%Y-%m-%d"),
+                            "title": meta.get("title", title), "url": yt["url"], "minutes": meta.get("minutes")})
+    bank.save(STATE, st)
+    telegram.send_text(f"🎞 Опубликовано: {title}\n▶️ {yt['url']}\n"
+                       + ("🖼 Обложка установлена" if ok else "⚠️ Обложка не установлена: подтверди канал по телефону "
+                          "(youtube.com/verify) и загрузи её вручную в YouTube Studio"))
+    print("▶️", yt["url"])

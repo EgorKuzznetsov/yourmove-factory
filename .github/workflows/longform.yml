@@ -50,6 +50,7 @@ jobs:
           path: |
             out/long.mp4
             out/long_thumb.jpg
+            out/long_meta.json
           retention-days: 7
           if-no-files-found: ignore
       - name: Сохранить историю

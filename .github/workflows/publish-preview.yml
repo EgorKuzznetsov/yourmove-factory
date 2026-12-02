@@ -1,0 +1,47 @@
+name: publish-preview
+# Опубликовать уже собранный проверочный длинный ролик (из longform preview) без пересборки.
+# Actions → publish-preview → Run workflow: run_id = номер запуска longform (из адреса страницы запуска).
+on:
+  workflow_dispatch:
+    inputs:
+      run_id: { description: "Номер запуска longform (preview)", required: true }
+      title: { description: "Название на YouTube (пусто = из сохранённых данных)", default: "" }
+      desc: { description: "Описание (пусто = из сохранённых данных)", default: "" }
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/download-artifact@v4
+        with:
+          name: longform
+          path: out
+          run-id: ${{ github.event.inputs.run_id }}
+          github-token: ${{ github.token }}
+      - env:
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          TITLE: ${{ github.event.inputs.title }}
+          DESC: ${{ github.event.inputs.desc }}
+        run: |
+          ls -la out
+          pip install -q -r requirements.txt
+          python -m factory.longform publish-saved --title "$TITLE" --desc "$DESC"
+      - run: |
+          git config user.name "factory-bot"
+          git config user.email "factory-bot@users.noreply.github.com"
+          git add state
+          git diff --cached --quiet && exit 0
+          git commit -m "publish-preview: ${{ github.run_id }}"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
