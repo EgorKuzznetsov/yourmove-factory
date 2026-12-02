@@ -7,6 +7,7 @@ on:
       run_id: { description: "Номер запуска longform (preview)", required: true }
       title: { description: "Название на YouTube (пусто = из сохранённых данных)", default: "" }
       desc: { description: "Описание (пусто = из сохранённых данных)", default: "" }
+      video: { description: "Только обложка: id уже опубликованного видео (пусто = публиковать)", default: "" }
 
 permissions:
   contents: write
@@ -34,10 +35,15 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           TITLE: ${{ github.event.inputs.title }}
           DESC: ${{ github.event.inputs.desc }}
+          VIDEO: ${{ github.event.inputs.video }}
         run: |
           ls -la out
           pip install -q -r requirements.txt
-          python -m factory.longform publish-saved --title "$TITLE" --desc "$DESC"
+          if [ -n "$VIDEO" ]; then
+            python -m factory.longform set-thumb --video "$VIDEO"
+          else
+            python -m factory.longform publish-saved --title "$TITLE" --desc "$DESC"
+          fi
       - run: |
           git config user.name "factory-bot"
           git config user.email "factory-bot@users.noreply.github.com"

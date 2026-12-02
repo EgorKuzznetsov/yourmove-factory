@@ -517,13 +517,20 @@ def produce(publish=True, scheduled=False):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["produce", "preview", "publish-saved"])
+    ap.add_argument("cmd", choices=["produce", "preview", "publish-saved", "set-thumb"])
+    ap.add_argument("--video", default="")
     ap.add_argument("--title", default="")
     ap.add_argument("--desc", default="")
     ap.add_argument("--scheduled", action="store_true")
     a = ap.parse_args()
     try:
-        if a.cmd == "publish-saved":
+        if a.cmd == "set-thumb":
+            tok = youtube.access_token()
+            ok = youtube.set_thumbnail(a.video, os.path.join(OUT, "long_thumb.jpg"), tok)
+            telegram.send_text("🖼 Обложка установлена" if ok else "⚠️ Обложку поставить не удалось, см. лог")
+            if not ok:
+                sys.exit(1)
+        elif a.cmd == "publish-saved":
             publish_saved(OUT, a.title or None, a.desc or None)
         else:
             produce(publish=a.cmd == "produce", scheduled=a.scheduled)
