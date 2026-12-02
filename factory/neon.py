@@ -290,6 +290,47 @@ SCENES.update({"chair": sc_chair, "rack": sc_rack, "cell": sc_cell, "dungeon": s
                "cage": sc_cage, "wheel": sc_wheel, "water": sc_water})
 
 
+def sc_ruins(L, r):
+    """Разрушенный город: обломанные силуэты домов, дым."""
+    x = 0
+    while x < W:
+        w, h = r.randint(100, 180), r.randint(250, 760)
+        top = FLOOR_Y - 60 - h
+        pts = [(x, FLOOR_Y - 60), (x, top + r.randint(0, 80)), (x + w * 0.4, top + r.randint(60, 160)),
+               (x + w * 0.7, top), (x + w, top + r.randint(40, 200)), (x + w, FLOOR_Y - 60)]
+        L.neon_line(pts, (200, 90, 60), 3)
+        for wy in range(int(top) + 60, FLOOR_Y - 100, 70):
+            for wx in range(int(x) + 20, int(x + w) - 26, 40):
+                if r.random() < 0.15:
+                    L.c.rectangle([wx, wy, wx + 14, wy + 22], fill=(255, 120, 60, 200))
+        x += w + r.randint(10, 40)
+    for _ in range(5):
+        cx, cy = r.uniform(100, W - 100), r.uniform(200, 600)
+        for k in range(4):
+            rr = 60 + k * 30
+            L.c.ellipse([cx - rr, cy - rr - k * 40, cx + rr, cy + rr - k * 40], outline=(90, 90, 100, 120), width=3)
+
+
+def sc_forest(L, r):
+    for _ in range(9):
+        x = r.uniform(40, W - 40)
+        h = r.uniform(600, 1000)
+        L.line([(x, FLOOR_Y), (x, FLOOR_Y - h)], (150, 110, 80), 8)
+        L.neon_line([(x - 150, FLOOR_Y - h + 320), (x, FLOOR_Y - h), (x + 150, FLOOR_Y - h + 320)], (60, 200, 110), 4)
+        L.neon_line([(x - 190, FLOOR_Y - h + 520), (x, FLOOR_Y - h + 200), (x + 190, FLOOR_Y - h + 520)],
+                    (60, 200, 110), 4)
+
+
+def sc_desert(L, r):
+    L.neon_ellipse([620, 260, 940, 580], (255, 170, 60), 6)
+    for k in range(3):
+        y = 1100 + k * 120
+        L.neon_line([(x, y + 40 * math.sin(x / 180 + k)) for x in range(0, W + 30, 30)], (230, 150, 70), 3)
+
+
+SCENES.update({"ruins": sc_ruins, "forest": sc_forest, "desert": sc_desert})
+
+
 def scene_image(name, seed):
     r = random.Random(seed)
     slats = name in ("room", "lab", "crowd", "chair", "cell", "rack", "wheel", "water")

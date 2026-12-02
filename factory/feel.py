@@ -419,6 +419,7 @@ class Renderer:
     def __init__(self, story, segs, total, seed):
         self.story, self.segs, self.total, self.seed = story, segs, total, seed
         self.cache = {}
+        self.captions = True  # длинные ролики рисуют свои подписи поверх широкого кадра
 
     def base(self, i):
         if i in self.cache:
@@ -511,8 +512,9 @@ class Renderer:
             img = img.crop((int(x0), int(y0), int(x0 + cw), int(y0 + ch))).resize((W, H), Image.BILINEAR)
         img = img.convert("RGB")
         d = ImageDraw.Draw(img, "RGBA")
-        caption(d, s, t)
-        if i == 0 and self.story.get("series"):
+        if self.captions:
+            caption(d, s, t)
+        if self.captions and i == 0 and self.story.get("series"):
             k = ease_out(prog(t, 0.15, 0.25))
             f = font(46, "black")
             txt_ = self.story["series"].upper()

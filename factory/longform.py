@@ -429,8 +429,8 @@ def fmt(t):
 def description(story, chapters, cfg):
     lines = [story["description"], "", "Chapters:", "0:00 Intro"]
     lines += [f"{fmt(st)} {name}" for st, name in chapters]
-    lines += ["", "Every day: short stories where YOU choose. Subscribe to YOUR MOVE.", "",
-              "#story #storytime #animation #mystery #yourmove"]
+    lines += ["", "What would it feel like? New stories every day. Subscribe to YOUR MOVE.", "",
+              "#whatif #whatwoulditfeellike #story #animation #yourmove"]
     return "\n".join(lines)
 
 
@@ -464,13 +464,20 @@ def produce(publish=True, scheduled=False):
         print("YouTube не подключён — пропуск")
         return
     t0 = time.time()
-    story = new_story()
+    style = cfg.get("longform", {}).get("style", "neon")
     os.makedirs(OUT, exist_ok=True)
     path = os.path.join(OUT, "long.mp4")
     thumb = os.path.join(OUT, "long_thumb.jpg")
     seed = int(time.time()) % 10000
-    segs, total, chapters = render(story, cfg, path, seed)
-    thumbnail(story, thumb, seed)
+    if style == "neon":
+        from . import longneon
+        story = longneon.new_story([p["title"] for p in load_state()["published"]])
+        segs, total, chapters = longneon.render(story, cfg, path, seed)
+        longneon.thumbnail(story, thumb, seed)
+    else:
+        story = new_story()
+        segs, total, chapters = render(story, cfg, path, seed)
+        thumbnail(story, thumb, seed)
     desc = description(story, chapters, cfg)
     print(f"🎬 «{story['title']}»: {total / 60:.1f} мин, {len(segs)} сцен, рендер {time.time() - t0:.0f} с")
     url = None
@@ -478,7 +485,8 @@ def produce(publish=True, scheduled=False):
         tok = youtube.access_token()
         if tok:
             meta = {"title": story["yt_title"][:100], "description": desc,
-                    "tags": ["story", "storytime", "animated story", "mystery", "twist ending", story["title"]]}
+                    "tags": ["what would it feel like", "what if", "story", "animation", "apocalypse",
+                             "last person on earth", story["title"]]}
             yt = youtube.upload(path, meta, tok, cfg.get("youtube", {}).get("privacy", "public"), "24", short=False)
             url = yt["url"]
             youtube.set_thumbnail(yt["id"], thumb, tok)
