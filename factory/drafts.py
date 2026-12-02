@@ -62,7 +62,7 @@ def ask_gemini(n, titles):
                     res, _ = request("POST", url, data=body)
                     break
                 except Exception as e:
-                    if attempt < 3 and re.search(r"HTTP (503|429|500)", str(e)):
+                    if attempt < 3 and re.search(r"HTTP (503|429|500)", str(e)) and "per day" not in str(e) and "quota" not in str(e).lower():
                         print(f"⏳ Gemini {model} занят, повтор через {15 * (attempt + 1)} с")
                         time.sleep(15 * (attempt + 1))
                         continue

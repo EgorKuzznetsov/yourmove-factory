@@ -85,7 +85,7 @@ def ask_story(titles):
                 return json.loads(txt)
             except Exception as e:
                 last = e
-                if attempt < 3 and re.search(r"HTTP (503|429|500)", str(e)):
+                if attempt < 3 and re.search(r"HTTP (503|429|500)", str(e)) and "per day" not in str(e) and "quota" not in str(e).lower():
                     time.sleep(15 * (attempt + 1))
                     continue
                 hint = re.search(r"use models/([\w.\-]+)", str(e))

@@ -82,7 +82,7 @@ def ask(titles):
                 return json.loads(re.sub(r"^```(json)?|```$", "", txt.strip()))
             except Exception as e:
                 last = e
-                if attempt < 3 and re.search(r"HTTP (503|429|500)", str(e)):
+                if attempt < 3 and re.search(r"HTTP (503|429|500)", str(e)) and "per day" not in str(e) and "quota" not in str(e).lower():
                     time.sleep(20 * (attempt + 1))
                     continue
                 hint = re.search(r"use models/([\w.\-]+)", str(e))

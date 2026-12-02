@@ -174,7 +174,7 @@ def ask_gemini(n, topics, theme="dark"):
                 return json.loads(txt)
             except Exception as e:
                 last = e
-                if attempt < 3 and re.search(r"HTTP (503|429|500)", str(e)):
+                if attempt < 3 and re.search(r"HTTP (503|429|500)", str(e)) and "per day" not in str(e) and "quota" not in str(e).lower():
                     time.sleep(15 * (attempt + 1))
                     continue
                 hint = re.search(r"use models/([\w.\-]+)", str(e))
@@ -212,7 +212,7 @@ def fact_check(items):
                     return out
                 break
             except Exception as e:
-                if attempt < 2 and re.search(r"HTTP (503|429|500)", str(e)):
+                if attempt < 2 and re.search(r"HTTP (503|429|500)", str(e)) and "per day" not in str(e) and "quota" not in str(e).lower():
                     time.sleep(15 * (attempt + 1))
                     continue
                 print("⚠️  проверка фактов:", str(e)[:160])
