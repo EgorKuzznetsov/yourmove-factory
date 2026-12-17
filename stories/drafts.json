@@ -234,5 +234,47 @@
     "kind": "feel",
     "status": "auto",
     "tg": 54
+  },
+  {
+    "id": "f1217082801",
+    "title": "Mask of Shame",
+    "kind": "feel",
+    "status": "auto",
+    "tg": 58
+  },
+  {
+    "id": "f1217082802",
+    "title": "Finger Pillory",
+    "kind": "feel",
+    "status": "auto",
+    "tg": 59
+  },
+  {
+    "id": "f1217082803",
+    "title": "Scottish Jougs",
+    "kind": "feel",
+    "status": "auto",
+    "tg": 60
+  },
+  {
+    "id": "f1217082804",
+    "title": "Chillon Dungeon",
+    "kind": "feel",
+    "status": "auto",
+    "tg": 61
+  },
+  {
+    "id": "f1217082805",
+    "title": "Riding the Stang",
+    "kind": "feel",
+    "status": "auto",
+    "tg": 62
+  },
+  {
+    "id": "f1217082806",
+    "title": "The In-Pace",
+    "kind": "feel",
+    "status": "auto",
+    "tg": 63
   }
 ]

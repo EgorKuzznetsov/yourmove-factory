@@ -2674,5 +2674,1003 @@
     "end": "Did you believe the Brazen Bull was a real device?",
     "id": "f1201213905",
     "series": "WHAT DID IT FEEL LIKE?"
+  },
+  {
+    "topic": "The Mask of Shame, Germany, 1680s",
+    "title": "Mask of Shame",
+    "yt_title": "What did it feel like in a Mask of Shame? 🎭",
+    "beats": [
+      {
+        "text": "Cold heavy iron clamps tight over your nose.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "chair",
+        "others": 2,
+        "fx": "shake",
+        "red": [
+          "h",
+          "e",
+          "a"
+        ]
+      },
+      {
+        "text": "A padlock clicks shut behind your neck.",
+        "visual": "card",
+        "card": "1682",
+        "sub": "NUREMBERG, GERMANY",
+        "scene": "chair",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "p",
+          "a",
+          "d"
+        ]
+      },
+      {
+        "text": "You told a forbidden joke at the tavern.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "dungeon",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "f",
+          "o",
+          "r"
+        ]
+      },
+      {
+        "text": "The mask has giant metal pig ears and long fake teeth.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "street",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "p",
+          "i",
+          "g"
+        ]
+      },
+      {
+        "text": "Guards drag you into the town center market.",
+        "visual": "crowd",
+        "card": "",
+        "sub": "",
+        "scene": "crowd",
+        "others": 3,
+        "fx": "none",
+        "red": [
+          "d",
+          "r",
+          "a"
+        ]
+      },
+      {
+        "text": "Two hundred neighbors point fingers and laugh at your snout.",
+        "visual": "crowd",
+        "card": "",
+        "sub": "",
+        "scene": "crowd",
+        "others": 3,
+        "fx": "none",
+        "red": [
+          "n",
+          "e",
+          "i"
+        ]
+      },
+      {
+        "text": "The narrow eye holes barely let you see your own feet.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "street",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "n",
+          "a",
+          "r"
+        ]
+      },
+      {
+        "text": "Rotten eggs hit the rusted metal right against your forehead.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "street",
+        "others": 2,
+        "fx": "shake",
+        "red": [
+          "R",
+          "o",
+          "t"
+        ]
+      },
+      {
+        "text": "Hours tick away under the scorching afternoon sun.",
+        "visual": "timer",
+        "card": "6 HOURS",
+        "sub": "IN THE SQUARE",
+        "scene": "street",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "s",
+          "c",
+          "o"
+        ]
+      },
+      {
+        "text": "You cannot wipe your sweating face or speak a single word.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "street",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "s",
+          "w",
+          "e"
+        ]
+      },
+      {
+        "text": "Your reputation in this town is destroyed for life.",
+        "visual": "stamp",
+        "card": "HUMILIATED",
+        "sub": "",
+        "scene": "crowd",
+        "others": 2,
+        "fx": "lightning",
+        "red": [
+          "d",
+          "e",
+          "s"
+        ]
+      },
+      {
+        "text": "Masks with long protruding tongues were reserved for gossips and slanderers.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "room",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "l",
+          "o",
+          "n"
+        ]
+      }
+    ],
+    "end": "Could you endure standing in that mask for six hours?",
+    "id": "f1217082801",
+    "series": "WHAT DID IT FEEL LIKE?"
+  },
+  {
+    "topic": "The Finger Pillory, England, 1720s",
+    "title": "Finger Pillory",
+    "yt_title": "What did it feel like in a Finger Pillory? 🔒",
+    "beats": [
+      {
+        "text": "A wooden beam slams down on your fingers.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "stocks",
+        "others": 2,
+        "fx": "shake",
+        "red": [
+          "s",
+          "l",
+          "a"
+        ]
+      },
+      {
+        "text": "An iron lock clicks shut inside the church wall.",
+        "visual": "card",
+        "card": "1724",
+        "sub": "ASHBY PARISH, ENGLAND",
+        "scene": "stocks",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "i",
+          "r",
+          "o"
+        ]
+      },
+      {
+        "text": "Your offense was falling asleep during a three hour Sunday sermon.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "room",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "f",
+          "a",
+          "l"
+        ]
+      },
+      {
+        "text": "Two bent fingers remain trapped inside deep carved wooden holes.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "stocks",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "b",
+          "e",
+          "n"
+        ]
+      },
+      {
+        "text": "You must bend your entire torso forward at waist height.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "stocks",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "e",
+          "n",
+          "t"
+        ]
+      },
+      {
+        "text": "Fifty parish churchgoers march past and stare in complete silence.",
+        "visual": "crowd",
+        "card": "",
+        "sub": "",
+        "scene": "crowd",
+        "others": 3,
+        "fx": "none",
+        "red": [
+          "s",
+          "t",
+          "a"
+        ]
+      },
+      {
+        "text": "Your lower back cramps violently after just thirty minutes.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "stocks",
+        "others": 0,
+        "fx": "shake",
+        "red": [
+          "c",
+          "r",
+          "a"
+        ]
+      },
+      {
+        "text": "Standing straight up would tear your trapped joints apart.",
+        "visual": "timer",
+        "card": "4 HOURS",
+        "sub": "LOCKED IN CHURCH",
+        "scene": "stocks",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "t",
+          "e",
+          "a"
+        ]
+      },
+      {
+        "text": "The stone sanctuary grows colder as night begins to fall.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "stocks",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "g",
+          "r",
+          "o"
+        ]
+      },
+      {
+        "text": "The village churchwarden finally turns the rusted brass key.",
+        "visual": "stamp",
+        "card": "RELEASED",
+        "sub": "",
+        "scene": "stocks",
+        "others": 1,
+        "fx": "flash",
+        "red": [
+          "r",
+          "u",
+          "s"
+        ]
+      },
+      {
+        "text": "Some church finger pillories remain installed in English pews today.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "room",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "r",
+          "e",
+          "m"
+        ]
+      }
+    ],
+    "end": "Would you keep quiet in that church?",
+    "id": "f1217082802",
+    "series": "WHAT DID IT FEEL LIKE?"
+  },
+  {
+    "topic": "The Iron Collar Jougs, Scotland, 1690s",
+    "title": "Scottish Jougs",
+    "yt_title": "What did it feel like locked in the Jougs? ⛓️",
+    "beats": [
+      {
+        "text": "Cold iron rings snap shut around your bare throat.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "street",
+        "others": 2,
+        "fx": "shake",
+        "red": [
+          "i",
+          "r",
+          "o"
+        ]
+      },
+      {
+        "text": "A short chain binds you to the church stone wall.",
+        "visual": "card",
+        "card": "1695",
+        "sub": "FIFE, SCOTLAND",
+        "scene": "street",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "s",
+          "h",
+          "o"
+        ]
+      },
+      {
+        "text": "You were accused of selling sour bread on the holy Sabbath.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "street",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "s",
+          "o",
+          "u"
+        ]
+      },
+      {
+        "text": "The collar measures barely four inches across your neck.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "street",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "f",
+          "o",
+          "u"
+        ]
+      },
+      {
+        "text": "A heavy padlock hangs heavy right below your chin.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "street",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "h",
+          "e",
+          "a"
+        ]
+      },
+      {
+        "text": "One hundred villagers assemble for morning Sunday service.",
+        "visual": "crowd",
+        "card": "",
+        "sub": "",
+        "scene": "crowd",
+        "others": 3,
+        "fx": "none",
+        "red": [
+          "v",
+          "i",
+          "l"
+        ]
+      },
+      {
+        "text": "Children throw mud and rotten cabbage at your exposed ears.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "street",
+        "others": 2,
+        "fx": "shake",
+        "red": [
+          "t",
+          "h",
+          "r"
+        ]
+      },
+      {
+        "text": "You cannot sit because the chain holds your head high.",
+        "visual": "timer",
+        "card": "8 HOURS",
+        "sub": "WITHOUT SITTING",
+        "scene": "street",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "c",
+          "a",
+          "n"
+        ]
+      },
+      {
+        "text": "Freezing Scottish rain soaks your wool coat to the skin.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "street",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "F",
+          "r",
+          "e"
+        ]
+      },
+      {
+        "text": "The elders declare your sinful soul cleansed by public penance.",
+        "visual": "stamp",
+        "card": "CLEANSED",
+        "sub": "",
+        "scene": "street",
+        "others": 2,
+        "fx": "lightning",
+        "red": [
+          "c",
+          "l",
+          "e"
+        ]
+      },
+      {
+        "text": "Original iron jougs are still visible chained to Scottish village walls.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "ruins",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "s",
+          "t",
+          "i"
+        ]
+      }
+    ],
+    "end": "Could you stand still for eight hours without collapsing?",
+    "id": "f1217082803",
+    "series": "WHAT DID IT FEEL LIKE?"
+  },
+  {
+    "topic": "The Dungeon of Chillon Castle, Switzerland, 1530s",
+    "title": "Chillon Dungeon",
+    "yt_title": "What did it feel like chained in Chillon Castle? 🏰",
+    "beats": [
+      {
+        "text": "Iron ring bolts lock around your bare ankle bones.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "dungeon",
+        "others": 2,
+        "fx": "shake",
+        "red": [
+          "I",
+          "r",
+          "o"
+        ]
+      },
+      {
+        "text": "A heavy stone dungeon sits beneath cold lake water.",
+        "visual": "card",
+        "card": "1532",
+        "sub": "CHILLON, SWITZERLAND",
+        "scene": "dungeon",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "s",
+          "t",
+          "o"
+        ]
+      },
+      {
+        "text": "You spoke out against the powerful Duke of Savoy.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "dungeon",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "s",
+          "p",
+          "o"
+        ]
+      },
+      {
+        "text": "Your heavy chain allows only three paces of movement total.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "t",
+          "h",
+          "r"
+        ]
+      },
+      {
+        "text": "The stone floor underfoot is carved into a circular rut.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "dungeon",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "c",
+          "i",
+          "r"
+        ]
+      },
+      {
+        "text": "Waves crash against the outside wall just above your head.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 0,
+        "fx": "lightning",
+        "red": [
+          "W",
+          "a",
+          "v"
+        ]
+      },
+      {
+        "text": "Damp fog seeps through high slits day and night.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "dungeon",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "D",
+          "a",
+          "m"
+        ]
+      },
+      {
+        "text": "Months blend together in the eternal subterranean gloom.",
+        "visual": "timer",
+        "card": "4 YEARS",
+        "sub": "CHAINED TO A PILLAR",
+        "scene": "dungeon",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "4",
+          "",
+          "Y"
+        ]
+      },
+      {
+        "text": "Bernese soldiers smash the dungeon doors down in triumph.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "dungeon",
+        "others": 3,
+        "fx": "flash",
+        "red": [
+          "s",
+          "m",
+          "a"
+        ]
+      },
+      {
+        "text": "You step into the blinding Swiss sunlight once again.",
+        "visual": "stamp",
+        "card": "FREE",
+        "sub": "",
+        "scene": "ruins",
+        "others": 2,
+        "fx": "lightning",
+        "red": [
+          "b",
+          "l",
+          "i"
+        ]
+      },
+      {
+        "text": "Lord Byron visited this pillar and carved his own name there.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "room",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "L",
+          "o",
+          "r"
+        ]
+      }
+    ],
+    "end": "Could you survive four years in that darkness?",
+    "id": "f1217082804",
+    "series": "WHAT DID IT FEEL LIKE?"
+  },
+  {
+    "topic": "The Stang, English Countryside, 1780s",
+    "title": "Riding the Stang",
+    "yt_title": "What did it feel like Riding the Stang? 🪵",
+    "beats": [
+      {
+        "text": "Rough hands shove a splintered wooden ladder between legs.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "street",
+        "others": 2,
+        "fx": "shake",
+        "red": [
+          "w",
+          "o",
+          "o"
+        ]
+      },
+      {
+        "text": "Ropes bind your wrists tight to the rough pole.",
+        "visual": "card",
+        "card": "1785",
+        "sub": "YORKSHIRE, ENGLAND",
+        "scene": "street",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "b",
+          "i",
+          "n"
+        ]
+      },
+      {
+        "text": "A village council accused you of mistreating your family.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "street",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "v",
+          "i",
+          "l"
+        ]
+      },
+      {
+        "text": "Four strong blacksmiths hoist the heavy beam high up.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "street",
+        "others": 3,
+        "fx": "none",
+        "red": [
+          "h",
+          "o",
+          "i"
+        ]
+      },
+      {
+        "text": "Hundreds bang metal frying pans and blow loud rams horns.",
+        "visual": "crowd",
+        "card": "",
+        "sub": "",
+        "scene": "crowd",
+        "others": 3,
+        "fx": "none",
+        "red": [
+          "l",
+          "o",
+          "u"
+        ]
+      },
+      {
+        "text": "The deafening noise follows your awkward parade down every alley.",
+        "visual": "crowd",
+        "card": "",
+        "sub": "",
+        "scene": "crowd",
+        "others": 3,
+        "fx": "shake",
+        "red": [
+          "d",
+          "e",
+          "a"
+        ]
+      },
+      {
+        "text": "You bounce violently on the narrow edge with every step.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "street",
+        "others": 1,
+        "fx": "shake",
+        "red": [
+          "b",
+          "o",
+          "u"
+        ]
+      },
+      {
+        "text": "Mud and animal dung fly straight at your eyes.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "street",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "M",
+          "u",
+          "d"
+        ]
+      },
+      {
+        "text": "The humiliating procession continues for three relentless miles across town.",
+        "visual": "timer",
+        "card": "3 MILES",
+        "sub": "PARADED IN PUBLIC",
+        "scene": "street",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "p",
+          "r",
+          "o"
+        ]
+      },
+      {
+        "text": "They drop you into a freezing ditch outside town borders.",
+        "visual": "stamp",
+        "card": "BANISHED",
+        "sub": "",
+        "scene": "forest",
+        "others": 2,
+        "fx": "lightning",
+        "red": [
+          "f",
+          "r",
+          "e"
+        ]
+      },
+      {
+        "text": "Riding the stang was illegal under English law but common.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "room",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "i",
+          "l",
+          "l"
+        ]
+      }
+    ],
+    "end": "Would you ever show your face in town again?",
+    "id": "f1217082805",
+    "series": "WHAT DID IT FEEL LIKE?"
+  },
+  {
+    "topic": "The In-Pace Cell, Medieval Monasteries, 1340s",
+    "title": "The In-Pace",
+    "yt_title": "What did it feel like in an In-Pace cell? 🪨",
+    "beats": [
+      {
+        "text": "A heavy iron hatch slams shut over the deep stone shaft.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 2,
+        "fx": "shake",
+        "red": [
+          "s",
+          "l",
+          "a"
+        ]
+      },
+      {
+        "text": "Absolute pitch darkness swallows your breath in one second.",
+        "visual": "card",
+        "card": "1342",
+        "sub": "CISTERCIAN ABBEY, FRANCE",
+        "scene": "cell",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "A",
+          "b",
+          "s"
+        ]
+      },
+      {
+        "text": "You broke your holy vows by teaching heretical texts.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "dungeon",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "h",
+          "o",
+          "l"
+        ]
+      },
+      {
+        "text": "The Latin sentence pronounced was vade in pace go in peace.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "v",
+          "a",
+          "d"
+        ]
+      },
+      {
+        "text": "The room is too short to fully extend your limbs.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "t",
+          "o",
+          "o"
+        ]
+      },
+      {
+        "text": "A small hatch in the ceiling lowers stale bread and water.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "s",
+          "t",
+          "a"
+        ]
+      },
+      {
+        "text": "No human voice will ever answer your desperate screams again.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 0,
+        "fx": "lightning",
+        "red": [
+          "d",
+          "e",
+          "s"
+        ]
+      },
+      {
+        "text": "Days and weeks vanish inside the total silent blackness.",
+        "visual": "timer",
+        "card": "500 DAYS",
+        "sub": "LOCKED ALONE",
+        "scene": "cell",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "s",
+          "i",
+          "l"
+        ]
+      },
+      {
+        "text": "You pray for daylight that will never ever return here.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "d",
+          "a",
+          "y"
+        ]
+      },
+      {
+        "text": "Your name is erased completely from the abbey registry parchment.",
+        "visual": "stamp",
+        "card": "FORGOTTEN",
+        "sub": "",
+        "scene": "cell",
+        "others": 0,
+        "fx": "flash",
+        "red": [
+          "e",
+          "r",
+          "a"
+        ]
+      },
+      {
+        "text": "Medieval church law officially called this sentence perpetual monastic enclosure.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "room",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "p",
+          "e",
+          "r"
+        ]
+      }
+    ],
+    "end": "How long would your mind stay sane in that dark?",
+    "id": "f1217082806",
+    "series": "WHAT DID IT FEEL LIKE?"
   }
 ]
