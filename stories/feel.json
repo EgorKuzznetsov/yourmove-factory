@@ -1284,40 +1284,190 @@
     "series": "WHAT DID IT FEEL LIKE?"
   },
   {
-    "topic": "Peine Forte et Dure, Salem, 1692",
-    "title": "More Weight",
-    "yt_title": "What did it feel like to be pressed in Salem? 🪨",
+    "topic": "The Drunkard's Cloak, Newcastle, 1650s",
+    "title": "The Drunkard's Cloak",
+    "yt_title": "What did it feel like wearing the Drunkard's Cloak? 🍺",
     "beats": [
       {
-        "text": "Another massive stone drops heavily onto the wooden board.",
+        "text": "A wooden beer cask traps your entire upper body.",
         "visual": "close",
         "card": "",
         "sub": "",
-        "scene": "room",
+        "scene": "stocks",
         "others": 0,
         "fx": "shake",
         "red": [
-          "m",
-          "a",
-          "s"
+          "b",
+          "e",
+          "e"
         ]
       },
       {
-        "text": "You are accused of witchcraft during the Salem hysteria.",
+        "text": "Puritan magistrates arrest you for chronic public drunkenness in the marketplace.",
         "visual": "card",
-        "card": "1692",
-        "sub": "SALEM, MASSACHUSETTS",
-        "scene": "room",
+        "card": "1655",
+        "sub": "NEWCASTLE ENGLAND",
+        "scene": "street",
         "others": 2,
         "fx": "none",
         "red": [
-          "w",
-          "i",
-          "t"
+          "d",
+          "r",
+          "u"
         ]
       },
       {
-        "text": "You lie flat on your back on hard frozen ground.",
+        "text": "Town constables drop a heavy fifty pound beer barrel over your head.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "street",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "f",
+          "i",
+          "f"
+        ]
+      },
+      {
+        "text": "Your head sticks through the top rim while two crude side holes pin your arms.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "stocks",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "p",
+          "i",
+          "n"
+        ]
+      },
+      {
+        "text": "Rough oak wood and metal hoops dig deeply into your bare shoulders.",
+        "visual": "timer",
+        "card": "MILE 2",
+        "sub": "PARADE MARCH",
+        "scene": "street",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "b",
+          "a",
+          "r"
+        ]
+      },
+      {
+        "text": "A laughing crowd pelts rotten turnips and street sludge at your face.",
+        "visual": "crowd",
+        "card": "",
+        "sub": "",
+        "scene": "crowd",
+        "others": 3,
+        "fx": "none",
+        "red": [
+          "l",
+          "a",
+          "u"
+        ]
+      },
+      {
+        "text": "You cannot raise your hands to wipe away the stinging rotten filth.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "stocks",
+        "others": 0,
+        "fx": "shake",
+        "red": [
+          "c",
+          "a",
+          "n"
+        ]
+      },
+      {
+        "text": "Four full hours stumbling down cobblestones leave you thoroughly battered and humiliated.",
+        "visual": "timer",
+        "card": "HOUR 4",
+        "sub": "PUBLIC SHAME",
+        "scene": "street",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "h",
+          "u",
+          "m"
+        ]
+      },
+      {
+        "text": "The magistrate releases you to warn the whole town against tavern vice.",
+        "visual": "stamp",
+        "card": "HUMILIATED",
+        "sub": "LESSON LEARNED",
+        "scene": "street",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "t",
+          "a",
+          "v"
+        ]
+      },
+      {
+        "text": "Across continental Europe this barrel punishment was known as the Schandmantel.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "street",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "S",
+          "c",
+          "h"
+        ]
+      }
+    ],
+    "end": "Would you ever touch ale again after this?",
+    "id": "f1207232004",
+    "series": "WHAT DID IT FEEL LIKE?"
+  },
+  {
+    "topic": "The Little Ease, Tower of London, 1605",
+    "title": "The Little Ease",
+    "yt_title": "What did it feel like in The Little Ease? 🔒",
+    "beats": [
+      {
+        "text": "You cannot stand up and you cannot lie down.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 0,
+        "fx": "shake",
+        "red": [
+          "c",
+          "a",
+          "n"
+        ]
+      },
+      {
+        "text": "Tower guards shove you deep into the freezing stone vaults.",
+        "visual": "card",
+        "card": "1605",
+        "sub": "TOWER OF LONDON",
+        "scene": "dungeon",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "s",
+          "t",
+          "o"
+        ]
+      },
+      {
+        "text": "The iron banded door slams shut leaving you in total blackness.",
         "visual": "wide",
         "card": "",
         "sub": "",
@@ -1325,290 +1475,412 @@
         "others": 1,
         "fx": "none",
         "red": [
+          "t",
+          "o",
+          "t"
+        ]
+      },
+      {
+        "text": "This stone room measures barely four feet on every single wall.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 0,
+        "fx": "none",
+        "red": [
           "f",
+          "o",
+          "u"
+        ]
+      },
+      {
+        "text": "Your knees press against stone while cold groundwater pools beneath your feet.",
+        "visual": "timer",
+        "card": "HOUR 18",
+        "sub": "NO POSTURE",
+        "scene": "cell",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "g",
           "r",
           "o"
         ]
       },
       {
-        "text": "Thick oak planks rest squarely over your ribs and chest.",
+        "text": "Rats splash through the dark sniffing your frozen hands and boots.",
         "visual": "close",
         "card": "",
         "sub": "",
-        "scene": "room",
-        "others": 1,
+        "scene": "cell",
+        "others": 0,
         "fx": "none",
         "red": [
-          "o",
+          "R",
           "a",
-          "k"
-        ]
-      },
-      {
-        "text": "Judges demand you enter a plea of guilty or not guilty.",
-        "visual": "wide",
-        "card": "",
-        "sub": "",
-        "scene": "room",
-        "others": 2,
-        "fx": "none",
-        "red": [
-          "e",
-          "n",
           "t"
         ]
       },
       {
-        "text": "If you plead, the court confiscates your farm from your children.",
-        "visual": "close",
+        "text": "Your cramping back muscles spasm continuously from the permanent bent crouch.",
+        "visual": "wide",
         "card": "",
         "sub": "",
-        "scene": "room",
-        "others": 1,
-        "fx": "none",
-        "red": [
-          "c",
-          "o",
-          "n"
-        ]
-      },
-      {
-        "text": "Sheriffs add rough field boulders over two agonizing days.",
-        "visual": "timer",
-        "card": "2 DAYS",
-        "sub": "UNDER CRUSHING WEIGHT",
-        "scene": "room",
-        "others": 2,
-        "fx": "none",
-        "red": [
-          "f",
-          "i",
-          "e"
-        ]
-      },
-      {
-        "text": "Over eight hundred pounds now compress every shallow gasp of breath.",
-        "visual": "timer",
-        "card": "800 LBS",
-        "sub": "TOTAL HEAVY ROCK",
-        "scene": "room",
+        "scene": "cell",
         "others": 0,
         "fx": "shake",
         "red": [
-          "s",
+          "m",
+          "u",
+          "s"
+        ]
+      },
+      {
+        "text": "After days without sleep your mind begins to invent phantom voices.",
+        "visual": "timer",
+        "card": "DAY 5",
+        "sub": "TOTAL COLLAPSE",
+        "scene": "cell",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "p",
           "h",
           "a"
         ]
       },
       {
-        "text": "Spectators and magistrates lean in closely, begging you to utter a plea.",
-        "visual": "crowd",
-        "card": "",
-        "sub": "",
-        "scene": "crowd",
-        "others": 3,
-        "fx": "none",
-        "red": [
-          "b",
-          "e",
-          "g"
-        ]
-      },
-      {
-        "text": "You stare back and whisper your final request: more weight.",
+        "text": "Guards drag your stiff paralyzed frame into the blinding corridor light.",
         "visual": "stamp",
-        "card": "DEFIANT",
-        "sub": "SILENT VICTORY",
-        "scene": "room",
-        "others": 1,
-        "fx": "lightning",
+        "card": "BROKEN",
+        "sub": "CONFESSION READY",
+        "scene": "dungeon",
+        "others": 2,
+        "fx": "flash",
         "red": [
-          "m",
-          "o",
+          "p",
+          "a",
           "r"
         ]
       },
       {
-        "text": "Eighty-one year old Giles Corey died silent, successfully preserving his entire family inheritance from government seizure.",
+        "text": "Catholic plotters and recusants endured this cell before brutal interrogations.",
         "visual": "wide",
         "card": "",
         "sub": "",
-        "scene": "room",
-        "others": 2,
+        "scene": "dungeon",
+        "others": 0,
         "fx": "none",
         "red": [
-          "f",
-          "a",
-          "m"
+          "i",
+          "n",
+          "t"
         ]
       }
     ],
-    "end": "Would you have stayed silent to protect your children?",
-    "id": "f1201213904",
+    "end": "Could you endure seven days in that crouch?",
+    "id": "f1207232001",
     "series": "WHAT DID IT FEEL LIKE?"
   },
   {
-    "topic": "The Brazen Bull, Ancient Sicily, 550 BC",
-    "title": "The Bronze Beast",
-    "yt_title": "What did it feel like inside the Brazen Bull? 🔥",
+    "topic": "The Oubliette, Meung-sur-Loire, 1460s",
+    "title": "The Pit of Oblivion",
+    "yt_title": "What did it feel like in a Medieval Oubliette? 🕳️",
     "beats": [
       {
-        "text": "The brass hatch slams shut, trapping you in darkness.",
+        "text": "The floor vanishes beneath your boots into pitch dark.",
         "visual": "close",
         "card": "",
         "sub": "",
-        "scene": "room",
+        "scene": "cave",
         "others": 0,
         "fx": "shake",
         "red": [
-          "b",
-          "r",
-          "a"
+          "f",
+          "l",
+          "o"
         ]
       },
       {
-        "text": "You are condemned by the ruthless ruler Phalaris.",
+        "text": "The castle bishop orders you thrown down into the deepest subterranean pit.",
         "visual": "card",
-        "card": "550 BC",
-        "sub": "AGRIGENTO, SICILY",
-        "scene": "room",
-        "others": 1,
+        "card": "1461",
+        "sub": "MEUNG-SUR-LOIRE",
+        "scene": "dungeon",
+        "others": 2,
         "fx": "none",
         "red": [
-          "r",
+          "s",
           "u",
-          "t"
+          "b"
         ]
       },
       {
-        "text": "You are trapped inside a hollow bronze sculpture of a giant bull.",
+        "text": "A round iron grate slams shut thirty feet directly above your head.",
         "visual": "wide",
         "card": "",
         "sub": "",
-        "scene": "room",
-        "others": 0,
+        "scene": "dungeon",
+        "others": 1,
         "fx": "none",
         "red": [
-          "b",
+          "i",
           "r",
           "o"
         ]
       },
       {
-        "text": "Soldiers build a roaring wood fire directly underneath the bronze belly.",
-        "visual": "wide",
-        "card": "",
-        "sub": "",
-        "scene": "city",
-        "others": 2,
-        "fx": "flash",
-        "red": [
-          "r",
-          "o",
-          "a"
-        ]
-      },
-      {
-        "text": "The curved metal floor quickly becomes too hot for your skin.",
+        "text": "The name of this prison comes from the French word meaning to forget.",
         "visual": "close",
         "card": "",
         "sub": "",
-        "scene": "room",
+        "scene": "cave",
         "others": 0,
         "fx": "none",
         "red": [
           "t",
           "o",
-          "o"
+          ""
         ]
       },
       {
-        "text": "Special brass acoustic pipes convert your desperate shouts into musical bull bellows.",
-        "visual": "close",
-        "card": "",
-        "sub": "",
-        "scene": "room",
+        "text": "You sit in damp mud surrounded by the damp chill of silence.",
+        "visual": "timer",
+        "card": "DAY 12",
+        "sub": "NO LIGHT",
+        "scene": "cave",
         "others": 0,
         "fx": "none",
         "red": [
+          "d",
           "a",
-          "c",
-          "o"
+          "m"
         ]
       },
       {
-        "text": "The tyrant and his guests feast outside, amused by the roaring bronze.",
-        "visual": "crowd",
+        "text": "Once each afternoon a single chunk of hard bread drops from above.",
+        "visual": "close",
         "card": "",
         "sub": "",
-        "scene": "crowd",
-        "others": 3,
+        "scene": "cave",
+        "others": 0,
         "fx": "none",
         "red": [
-          "f",
-          "e",
-          "a"
+          "h",
+          "a",
+          "r"
         ]
       },
       {
-        "text": "Interior air reaches scorching heat within two unbearable hours.",
+        "text": "Without sunlight your internal clock dissolves until seconds feel like endless hours.",
         "visual": "timer",
-        "card": "2 HOURS",
-        "sub": "RISING HEAT",
-        "scene": "room",
+        "card": "DAY 40",
+        "sub": "TOTAL SENSORY",
+        "scene": "cave",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "e",
+          "n",
+          "d"
+        ]
+      },
+      {
+        "text": "You curl against slippery stones waiting for a voice that never arrives.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "cave",
         "others": 0,
         "fx": "none",
         "red": [
           "s",
-          "c",
-          "o"
+          "l",
+          "i"
         ]
       },
       {
-        "text": "This nightmarish punishment became one of history's most famous horror tales.",
-        "visual": "wide",
-        "card": "",
-        "sub": "",
-        "scene": "city",
-        "others": 1,
-        "fx": "none",
+        "text": "You are condemned to stay until the living world completely forgets you.",
+        "visual": "stamp",
+        "card": "FORGOTTEN",
+        "sub": "BURIED ALIVE",
+        "scene": "cave",
+        "others": 0,
+        "fx": "lightning",
         "red": [
-          "h",
+          "f",
           "o",
           "r"
         ]
       },
       {
-        "text": "Historians confirm the Brazen Bull was almost certainly political myth and propaganda.",
-        "visual": "stamp",
-        "card": "MYTH",
-        "sub": "HISTORICAL FICTION",
-        "scene": "room",
-        "others": 0,
-        "fx": "flash",
-        "red": [
-          "p",
-          "o",
-          "l"
-        ]
-      },
-      {
-        "text": "No archaeological evidence or contemporary ancient records prove anyone was ever placed inside such a device.",
-        "visual": "wide",
+        "text": "Famous French poet François Villon survived this exact pit and wrote verses afterward.",
+        "visual": "close",
         "card": "",
         "sub": "",
-        "scene": "city",
+        "scene": "cave",
         "others": 0,
         "fx": "none",
         "red": [
-          "n",
-          "o",
-          ""
+          "F",
+          "r",
+          "a"
         ]
       }
     ],
-    "end": "Did you believe the Brazen Bull was a real device?",
-    "id": "f1201213905",
+    "end": "How long before the darkness broke you?",
+    "id": "f1207232005",
+    "series": "WHAT DID IT FEEL LIKE?"
+  },
+  {
+    "topic": "The Lead Chambers, Venice Doge's Palace, 1750s",
+    "title": "The Piombi",
+    "yt_title": "What did it feel like in the Lead Chambers of Venice? ☀️",
+    "beats": [
+      {
+        "text": "The air burns your throat like an open furnace blast.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 0,
+        "fx": "lightning",
+        "red": [
+          "o",
+          "p",
+          "e"
+        ]
+      },
+      {
+        "text": "The secret inquisitors of Venice condemn you without revealing your specific crime.",
+        "visual": "card",
+        "card": "1755",
+        "sub": "DOGE'S PALACE",
+        "scene": "dungeon",
+        "others": 3,
+        "fx": "none",
+        "red": [
+          "s",
+          "e",
+          "c"
+        ]
+      },
+      {
+        "text": "Guards lock you in an attic cell directly underneath massive lead shingles.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "l",
+          "e",
+          "a"
+        ]
+      },
+      {
+        "text": "The summer Mediterranean sun bakes the roof until metal plates radiate heat.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "r",
+          "a",
+          "d"
+        ]
+      },
+      {
+        "text": "Fleas multiply by the thousands in your woolen straw mattress pad.",
+        "visual": "timer",
+        "card": "NOON",
+        "sub": "115 DEGREES",
+        "scene": "cell",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "F",
+          "l",
+          "e"
+        ]
+      },
+      {
+        "text": "Sweat pours constantly into your burning eyes as thick foul air stagnates.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 0,
+        "fx": "shake",
+        "red": [
+          "S",
+          "w",
+          "e"
+        ]
+      },
+      {
+        "text": "You press your face against low floorboards hoping for one stray draft.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "f",
+          "l",
+          "o"
+        ]
+      },
+      {
+        "text": "Months pass under this blazing ceiling with zero news from outside.",
+        "visual": "timer",
+        "card": "MONTH 14",
+        "sub": "NO VISITATION",
+        "scene": "cell",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "b",
+          "l",
+          "a"
+        ]
+      },
+      {
+        "text": "No ordinary prisoner is expected to ever leave these sweltering rafters alive.",
+        "visual": "stamp",
+        "card": "TRAPPED",
+        "sub": "VENICE SECRET",
+        "scene": "cell",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "a",
+          "l",
+          "i"
+        ]
+      },
+      {
+        "text": "Giacomo Casanova famously escaped through that scorching lead roof using an iron spike.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 0,
+        "fx": "flash",
+        "red": [
+          "C",
+          "a",
+          "s"
+        ]
+      }
+    ],
+    "end": "Could your mind survive that summer heat?",
+    "id": "f1207232003",
     "series": "WHAT DID IT FEEL LIKE?"
   },
   {
@@ -1790,156 +2062,6 @@
     "series": "WHAT DID IT FEEL LIKE?"
   },
   {
-    "topic": "The Little Ease, Tower of London, 1605",
-    "title": "The Little Ease",
-    "yt_title": "What did it feel like in The Little Ease? 🔒",
-    "beats": [
-      {
-        "text": "You cannot stand up and you cannot lie down.",
-        "visual": "close",
-        "card": "",
-        "sub": "",
-        "scene": "cell",
-        "others": 0,
-        "fx": "shake",
-        "red": [
-          "c",
-          "a",
-          "n"
-        ]
-      },
-      {
-        "text": "Tower guards shove you deep into the freezing stone vaults.",
-        "visual": "card",
-        "card": "1605",
-        "sub": "TOWER OF LONDON",
-        "scene": "dungeon",
-        "others": 2,
-        "fx": "none",
-        "red": [
-          "s",
-          "t",
-          "o"
-        ]
-      },
-      {
-        "text": "The iron banded door slams shut leaving you in total blackness.",
-        "visual": "wide",
-        "card": "",
-        "sub": "",
-        "scene": "dungeon",
-        "others": 1,
-        "fx": "none",
-        "red": [
-          "t",
-          "o",
-          "t"
-        ]
-      },
-      {
-        "text": "This stone room measures barely four feet on every single wall.",
-        "visual": "close",
-        "card": "",
-        "sub": "",
-        "scene": "cell",
-        "others": 0,
-        "fx": "none",
-        "red": [
-          "f",
-          "o",
-          "u"
-        ]
-      },
-      {
-        "text": "Your knees press against stone while cold groundwater pools beneath your feet.",
-        "visual": "timer",
-        "card": "HOUR 18",
-        "sub": "NO POSTURE",
-        "scene": "cell",
-        "others": 0,
-        "fx": "none",
-        "red": [
-          "g",
-          "r",
-          "o"
-        ]
-      },
-      {
-        "text": "Rats splash through the dark sniffing your frozen hands and boots.",
-        "visual": "close",
-        "card": "",
-        "sub": "",
-        "scene": "cell",
-        "others": 0,
-        "fx": "none",
-        "red": [
-          "R",
-          "a",
-          "t"
-        ]
-      },
-      {
-        "text": "Your cramping back muscles spasm continuously from the permanent bent crouch.",
-        "visual": "wide",
-        "card": "",
-        "sub": "",
-        "scene": "cell",
-        "others": 0,
-        "fx": "shake",
-        "red": [
-          "m",
-          "u",
-          "s"
-        ]
-      },
-      {
-        "text": "After days without sleep your mind begins to invent phantom voices.",
-        "visual": "timer",
-        "card": "DAY 5",
-        "sub": "TOTAL COLLAPSE",
-        "scene": "cell",
-        "others": 0,
-        "fx": "none",
-        "red": [
-          "p",
-          "h",
-          "a"
-        ]
-      },
-      {
-        "text": "Guards drag your stiff paralyzed frame into the blinding corridor light.",
-        "visual": "stamp",
-        "card": "BROKEN",
-        "sub": "CONFESSION READY",
-        "scene": "dungeon",
-        "others": 2,
-        "fx": "flash",
-        "red": [
-          "p",
-          "a",
-          "r"
-        ]
-      },
-      {
-        "text": "Catholic plotters and recusants endured this cell before brutal interrogations.",
-        "visual": "wide",
-        "card": "",
-        "sub": "",
-        "scene": "dungeon",
-        "others": 0,
-        "fx": "none",
-        "red": [
-          "i",
-          "n",
-          "t"
-        ]
-      }
-    ],
-    "end": "Could you endure seven days in that crouch?",
-    "id": "f1207232001",
-    "series": "WHAT DID IT FEEL LIKE?"
-  },
-  {
     "topic": "The Treadwheel, Coldbath Fields Prison, 1850s",
     "title": "The Silent Treadwheel",
     "yt_title": "What did it feel like on the Victorian Treadwheel? ⚙️",
@@ -2076,232 +2198,124 @@
     "series": "WHAT DID IT FEEL LIKE?"
   },
   {
-    "topic": "The Lead Chambers, Venice Doge's Palace, 1750s",
-    "title": "The Piombi",
-    "yt_title": "What did it feel like in the Lead Chambers of Venice? ☀️",
+    "topic": "Peine Forte et Dure, Salem, 1692",
+    "title": "More Weight",
+    "yt_title": "What did it feel like to be pressed in Salem? 🪨",
     "beats": [
       {
-        "text": "The air burns your throat like an open furnace blast.",
+        "text": "Another massive stone drops heavily onto the wooden board.",
         "visual": "close",
         "card": "",
         "sub": "",
-        "scene": "cell",
-        "others": 0,
-        "fx": "lightning",
-        "red": [
-          "o",
-          "p",
-          "e"
-        ]
-      },
-      {
-        "text": "The secret inquisitors of Venice condemn you without revealing your specific crime.",
-        "visual": "card",
-        "card": "1755",
-        "sub": "DOGE'S PALACE",
-        "scene": "dungeon",
-        "others": 3,
-        "fx": "none",
-        "red": [
-          "s",
-          "e",
-          "c"
-        ]
-      },
-      {
-        "text": "Guards lock you in an attic cell directly underneath massive lead shingles.",
-        "visual": "wide",
-        "card": "",
-        "sub": "",
-        "scene": "cell",
-        "others": 1,
-        "fx": "none",
-        "red": [
-          "l",
-          "e",
-          "a"
-        ]
-      },
-      {
-        "text": "The summer Mediterranean sun bakes the roof until metal plates radiate heat.",
-        "visual": "close",
-        "card": "",
-        "sub": "",
-        "scene": "cell",
-        "others": 0,
-        "fx": "none",
-        "red": [
-          "r",
-          "a",
-          "d"
-        ]
-      },
-      {
-        "text": "Fleas multiply by the thousands in your woolen straw mattress pad.",
-        "visual": "timer",
-        "card": "NOON",
-        "sub": "115 DEGREES",
-        "scene": "cell",
-        "others": 0,
-        "fx": "none",
-        "red": [
-          "F",
-          "l",
-          "e"
-        ]
-      },
-      {
-        "text": "Sweat pours constantly into your burning eyes as thick foul air stagnates.",
-        "visual": "close",
-        "card": "",
-        "sub": "",
-        "scene": "cell",
+        "scene": "room",
         "others": 0,
         "fx": "shake",
         "red": [
-          "S",
-          "w",
-          "e"
+          "m",
+          "a",
+          "s"
         ]
       },
       {
-        "text": "You press your face against low floorboards hoping for one stray draft.",
+        "text": "You are accused of witchcraft during the Salem hysteria.",
+        "visual": "card",
+        "card": "1692",
+        "sub": "SALEM, MASSACHUSETTS",
+        "scene": "room",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "w",
+          "i",
+          "t"
+        ]
+      },
+      {
+        "text": "You lie flat on your back on hard frozen ground.",
         "visual": "wide",
         "card": "",
         "sub": "",
-        "scene": "cell",
-        "others": 0,
+        "scene": "dungeon",
+        "others": 1,
         "fx": "none",
         "red": [
           "f",
-          "l",
+          "r",
           "o"
         ]
       },
       {
-        "text": "Months pass under this blazing ceiling with zero news from outside.",
-        "visual": "timer",
-        "card": "MONTH 14",
-        "sub": "NO VISITATION",
-        "scene": "cell",
-        "others": 0,
-        "fx": "none",
-        "red": [
-          "b",
-          "l",
-          "a"
-        ]
-      },
-      {
-        "text": "No ordinary prisoner is expected to ever leave these sweltering rafters alive.",
-        "visual": "stamp",
-        "card": "TRAPPED",
-        "sub": "VENICE SECRET",
-        "scene": "cell",
-        "others": 0,
-        "fx": "none",
-        "red": [
-          "a",
-          "l",
-          "i"
-        ]
-      },
-      {
-        "text": "Giacomo Casanova famously escaped through that scorching lead roof using an iron spike.",
+        "text": "Thick oak planks rest squarely over your ribs and chest.",
         "visual": "close",
         "card": "",
         "sub": "",
-        "scene": "cell",
-        "others": 0,
-        "fx": "flash",
-        "red": [
-          "C",
-          "a",
-          "s"
-        ]
-      }
-    ],
-    "end": "Could your mind survive that summer heat?",
-    "id": "f1207232003",
-    "series": "WHAT DID IT FEEL LIKE?"
-  },
-  {
-    "topic": "The Drunkard's Cloak, Newcastle, 1650s",
-    "title": "The Drunkard's Cloak",
-    "yt_title": "What did it feel like wearing the Drunkard's Cloak? 🍺",
-    "beats": [
-      {
-        "text": "A wooden beer cask traps your entire upper body.",
-        "visual": "close",
-        "card": "",
-        "sub": "",
-        "scene": "stocks",
-        "others": 0,
-        "fx": "shake",
-        "red": [
-          "b",
-          "e",
-          "e"
-        ]
-      },
-      {
-        "text": "Puritan magistrates arrest you for chronic public drunkenness in the marketplace.",
-        "visual": "card",
-        "card": "1655",
-        "sub": "NEWCASTLE ENGLAND",
-        "scene": "street",
-        "others": 2,
+        "scene": "room",
+        "others": 1,
         "fx": "none",
         "red": [
-          "d",
-          "r",
-          "u"
+          "o",
+          "a",
+          "k"
         ]
       },
       {
-        "text": "Town constables drop a heavy fifty pound beer barrel over your head.",
+        "text": "Judges demand you enter a plea of guilty or not guilty.",
         "visual": "wide",
         "card": "",
         "sub": "",
-        "scene": "street",
+        "scene": "room",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "e",
+          "n",
+          "t"
+        ]
+      },
+      {
+        "text": "If you plead, the court confiscates your farm from your children.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "room",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "c",
+          "o",
+          "n"
+        ]
+      },
+      {
+        "text": "Sheriffs add rough field boulders over two agonizing days.",
+        "visual": "timer",
+        "card": "2 DAYS",
+        "sub": "UNDER CRUSHING WEIGHT",
+        "scene": "room",
         "others": 2,
         "fx": "none",
         "red": [
           "f",
           "i",
-          "f"
+          "e"
         ]
       },
       {
-        "text": "Your head sticks through the top rim while two crude side holes pin your arms.",
-        "visual": "close",
-        "card": "",
-        "sub": "",
-        "scene": "stocks",
-        "others": 0,
-        "fx": "none",
-        "red": [
-          "p",
-          "i",
-          "n"
-        ]
-      },
-      {
-        "text": "Rough oak wood and metal hoops dig deeply into your bare shoulders.",
+        "text": "Over eight hundred pounds now compress every shallow gasp of breath.",
         "visual": "timer",
-        "card": "MILE 2",
-        "sub": "PARADE MARCH",
-        "scene": "street",
-        "others": 1,
-        "fx": "none",
+        "card": "800 LBS",
+        "sub": "TOTAL HEAVY ROCK",
+        "scene": "room",
+        "others": 0,
+        "fx": "shake",
         "red": [
-          "b",
-          "a",
-          "r"
+          "s",
+          "h",
+          "a"
         ]
       },
       {
-        "text": "A laughing crowd pelts rotten turnips and street sludge at your face.",
+        "text": "Spectators and magistrates lean in closely, begging you to utter a plea.",
         "visual": "crowd",
         "card": "",
         "sub": "",
@@ -2309,220 +2323,42 @@
         "others": 3,
         "fx": "none",
         "red": [
-          "l",
-          "a",
-          "u"
-        ]
-      },
-      {
-        "text": "You cannot raise your hands to wipe away the stinging rotten filth.",
-        "visual": "close",
-        "card": "",
-        "sub": "",
-        "scene": "stocks",
-        "others": 0,
-        "fx": "shake",
-        "red": [
-          "c",
-          "a",
-          "n"
-        ]
-      },
-      {
-        "text": "Four full hours stumbling down cobblestones leave you thoroughly battered and humiliated.",
-        "visual": "timer",
-        "card": "HOUR 4",
-        "sub": "PUBLIC SHAME",
-        "scene": "street",
-        "others": 1,
-        "fx": "none",
-        "red": [
-          "h",
-          "u",
-          "m"
-        ]
-      },
-      {
-        "text": "The magistrate releases you to warn the whole town against tavern vice.",
-        "visual": "stamp",
-        "card": "HUMILIATED",
-        "sub": "LESSON LEARNED",
-        "scene": "street",
-        "others": 2,
-        "fx": "none",
-        "red": [
-          "t",
-          "a",
-          "v"
-        ]
-      },
-      {
-        "text": "Across continental Europe this barrel punishment was known as the Schandmantel.",
-        "visual": "wide",
-        "card": "",
-        "sub": "",
-        "scene": "street",
-        "others": 0,
-        "fx": "none",
-        "red": [
-          "S",
-          "c",
-          "h"
-        ]
-      }
-    ],
-    "end": "Would you ever touch ale again after this?",
-    "id": "f1207232004",
-    "series": "WHAT DID IT FEEL LIKE?"
-  },
-  {
-    "topic": "The Oubliette, Meung-sur-Loire, 1460s",
-    "title": "The Pit of Oblivion",
-    "yt_title": "What did it feel like in a Medieval Oubliette? 🕳️",
-    "beats": [
-      {
-        "text": "The floor vanishes beneath your boots into pitch dark.",
-        "visual": "close",
-        "card": "",
-        "sub": "",
-        "scene": "cave",
-        "others": 0,
-        "fx": "shake",
-        "red": [
-          "f",
-          "l",
-          "o"
-        ]
-      },
-      {
-        "text": "The castle bishop orders you thrown down into the deepest subterranean pit.",
-        "visual": "card",
-        "card": "1461",
-        "sub": "MEUNG-SUR-LOIRE",
-        "scene": "dungeon",
-        "others": 2,
-        "fx": "none",
-        "red": [
-          "s",
-          "u",
-          "b"
-        ]
-      },
-      {
-        "text": "A round iron grate slams shut thirty feet directly above your head.",
-        "visual": "wide",
-        "card": "",
-        "sub": "",
-        "scene": "dungeon",
-        "others": 1,
-        "fx": "none",
-        "red": [
-          "i",
-          "r",
-          "o"
-        ]
-      },
-      {
-        "text": "The name of this prison comes from the French word meaning to forget.",
-        "visual": "close",
-        "card": "",
-        "sub": "",
-        "scene": "cave",
-        "others": 0,
-        "fx": "none",
-        "red": [
-          "t",
-          "o",
-          ""
-        ]
-      },
-      {
-        "text": "You sit in damp mud surrounded by the damp chill of silence.",
-        "visual": "timer",
-        "card": "DAY 12",
-        "sub": "NO LIGHT",
-        "scene": "cave",
-        "others": 0,
-        "fx": "none",
-        "red": [
-          "d",
-          "a",
-          "m"
-        ]
-      },
-      {
-        "text": "Once each afternoon a single chunk of hard bread drops from above.",
-        "visual": "close",
-        "card": "",
-        "sub": "",
-        "scene": "cave",
-        "others": 0,
-        "fx": "none",
-        "red": [
-          "h",
-          "a",
-          "r"
-        ]
-      },
-      {
-        "text": "Without sunlight your internal clock dissolves until seconds feel like endless hours.",
-        "visual": "timer",
-        "card": "DAY 40",
-        "sub": "TOTAL SENSORY",
-        "scene": "cave",
-        "others": 0,
-        "fx": "none",
-        "red": [
+          "b",
           "e",
-          "n",
-          "d"
+          "g"
         ]
       },
       {
-        "text": "You curl against slippery stones waiting for a voice that never arrives.",
-        "visual": "wide",
-        "card": "",
-        "sub": "",
-        "scene": "cave",
-        "others": 0,
-        "fx": "none",
-        "red": [
-          "s",
-          "l",
-          "i"
-        ]
-      },
-      {
-        "text": "You are condemned to stay until the living world completely forgets you.",
+        "text": "You stare back and whisper your final request: more weight.",
         "visual": "stamp",
-        "card": "FORGOTTEN",
-        "sub": "BURIED ALIVE",
-        "scene": "cave",
-        "others": 0,
+        "card": "DEFIANT",
+        "sub": "SILENT VICTORY",
+        "scene": "room",
+        "others": 1,
         "fx": "lightning",
         "red": [
-          "f",
+          "m",
           "o",
           "r"
         ]
       },
       {
-        "text": "Famous French poet François Villon survived this exact pit and wrote verses afterward.",
-        "visual": "close",
+        "text": "Eighty-one year old Giles Corey died silent, successfully preserving his entire family inheritance from government seizure.",
+        "visual": "wide",
         "card": "",
         "sub": "",
-        "scene": "cave",
-        "others": 0,
+        "scene": "room",
+        "others": 2,
         "fx": "none",
         "red": [
-          "F",
-          "r",
-          "a"
+          "f",
+          "a",
+          "m"
         ]
       }
     ],
-    "end": "How long before the darkness broke you?",
-    "id": "f1207232005",
+    "end": "Would you have stayed silent to protect your children?",
+    "id": "f1201213904",
     "series": "WHAT DID IT FEEL LIKE?"
   },
   {
@@ -2673,6 +2509,170 @@
     ],
     "end": "Did you think this device was real history?",
     "id": "f1207232006",
+    "series": "WHAT DID IT FEEL LIKE?"
+  },
+  {
+    "topic": "The Brazen Bull, Ancient Sicily, 550 BC",
+    "title": "The Bronze Beast",
+    "yt_title": "What did it feel like inside the Brazen Bull? 🔥",
+    "beats": [
+      {
+        "text": "The brass hatch slams shut, trapping you in darkness.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "room",
+        "others": 0,
+        "fx": "shake",
+        "red": [
+          "b",
+          "r",
+          "a"
+        ]
+      },
+      {
+        "text": "You are condemned by the ruthless ruler Phalaris.",
+        "visual": "card",
+        "card": "550 BC",
+        "sub": "AGRIGENTO, SICILY",
+        "scene": "room",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "r",
+          "u",
+          "t"
+        ]
+      },
+      {
+        "text": "You are trapped inside a hollow bronze sculpture of a giant bull.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "room",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "b",
+          "r",
+          "o"
+        ]
+      },
+      {
+        "text": "Soldiers build a roaring wood fire directly underneath the bronze belly.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "city",
+        "others": 2,
+        "fx": "flash",
+        "red": [
+          "r",
+          "o",
+          "a"
+        ]
+      },
+      {
+        "text": "The curved metal floor quickly becomes too hot for your skin.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "room",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "t",
+          "o",
+          "o"
+        ]
+      },
+      {
+        "text": "Special brass acoustic pipes convert your desperate shouts into musical bull bellows.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "room",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "a",
+          "c",
+          "o"
+        ]
+      },
+      {
+        "text": "The tyrant and his guests feast outside, amused by the roaring bronze.",
+        "visual": "crowd",
+        "card": "",
+        "sub": "",
+        "scene": "crowd",
+        "others": 3,
+        "fx": "none",
+        "red": [
+          "f",
+          "e",
+          "a"
+        ]
+      },
+      {
+        "text": "Interior air reaches scorching heat within two unbearable hours.",
+        "visual": "timer",
+        "card": "2 HOURS",
+        "sub": "RISING HEAT",
+        "scene": "room",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "s",
+          "c",
+          "o"
+        ]
+      },
+      {
+        "text": "This nightmarish punishment became one of history's most famous horror tales.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "city",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "h",
+          "o",
+          "r"
+        ]
+      },
+      {
+        "text": "Historians confirm the Brazen Bull was almost certainly political myth and propaganda.",
+        "visual": "stamp",
+        "card": "MYTH",
+        "sub": "HISTORICAL FICTION",
+        "scene": "room",
+        "others": 0,
+        "fx": "flash",
+        "red": [
+          "p",
+          "o",
+          "l"
+        ]
+      },
+      {
+        "text": "No archaeological evidence or contemporary ancient records prove anyone was ever placed inside such a device.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "city",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "n",
+          "o",
+          ""
+        ]
+      }
+    ],
+    "end": "Did you believe the Brazen Bull was a real device?",
+    "id": "f1201213905",
     "series": "WHAT DID IT FEEL LIKE?"
   }
 ]

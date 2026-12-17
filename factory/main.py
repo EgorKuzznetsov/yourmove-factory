@@ -40,7 +40,7 @@ def due_today(cfg):
     today = now.strftime("%Y-%m-%d")
     mins = now.hour * 60 + now.minute
     slots = [t for t in cfg.get("times", [cfg.get("time", "18:00")])]
-    started = [t for t in slots if int(t[:2]) * 60 + int(t[3:]) - 10 <= mins]
+    started = [t for t in slots if int(t[:2]) * 60 + int(t[3:]) - 10 <= mins < int(t[:2]) * 60 + int(t[3:]) + 240]
     if not started:
         return False
     slot = max(started)  # последний начавшийся слот сегодня

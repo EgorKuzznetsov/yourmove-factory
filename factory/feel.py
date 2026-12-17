@@ -72,6 +72,14 @@ NO GORE: never describe blood, wounds, broken bones or body damage. Create horro
 waiting, darkness, the crowd watching, the time passing, the creak of wood and rope, and real numbers
 (years, hours, how many people). Keep it suitable for a 13+ audience. Never describe how to hurt someone today.
 
+WHAT WORKS BEST ON THIS CHANNEL (follow this closely):
+the top video was "What did it feel like in a scold's bridle?" (an iron cage locked over your head in public).
+Prefer: devices locked ON your body or head (bridles, iron collars, masks of shame, the drunkard's cloak,
+finger pillories, shackles), public humiliation in front of neighbours, and tiny cells where you cannot
+stand or lie (little ease, oubliette, famous prison cells). The first beat must be the device closing on you
+or the door locking ("Cold iron snaps shut around your entire head."). Avoid sea and ship punishments.
+yt_title pattern: "What did it feel like in a [device]? [emoji]" or "What did it feel like to be locked in [place]?".
+
 STRUCTURE (very important for retention):
 beat 1: start IN THE MIDDLE of the most intense moment, max 9 words, visual "close", fx "shake" or "lightning".
 beat 2: a "card" with the year (card) and the place (sub), for example card "1590", sub "TOWER OF LONDON".
