@@ -3672,5 +3672,919 @@
     "end": "Would you ever show your face in town again?",
     "id": "f1217082805",
     "series": "WHAT DID IT FEEL LIKE?"
+  },
+  {
+    "topic": "The Spanish Donkey, Holy Roman Empire, 1630s",
+    "title": "The Wooden Horse",
+    "yt_title": "What did it feel like on the Spanish Donkey? 🪵",
+    "beats": [
+      {
+        "text": "A razor sharp wooden ridge bites into your seat.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "chair",
+        "others": 2,
+        "fx": "shake",
+        "red": [
+          "r",
+          "a",
+          "z"
+        ]
+      },
+      {
+        "text": "The military tribunal has decreed your punishment for insubordination.",
+        "visual": "card",
+        "card": "1632",
+        "sub": "BAVARIAN CAMP",
+        "scene": "room",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "p",
+          "u",
+          "n"
+        ]
+      },
+      {
+        "text": "You straddle a triangular timber beam high off the ground.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "street",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "t",
+          "r",
+          "i"
+        ]
+      },
+      {
+        "text": "Your feet dangle completely in the air without any support.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "chair",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "f",
+          "e",
+          "e"
+        ]
+      },
+      {
+        "text": "Guards tie heavy iron kettlebells to both your ankles.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "street",
+        "others": 2,
+        "fx": "shake",
+        "red": [
+          "i",
+          "r",
+          "o"
+        ]
+      },
+      {
+        "text": "The entire regiment gathers around the courtyard to mock you.",
+        "visual": "crowd",
+        "card": "",
+        "sub": "",
+        "scene": "crowd",
+        "others": 3,
+        "fx": "none",
+        "red": [
+          "m",
+          "o",
+          "c"
+        ]
+      },
+      {
+        "text": "Gravity pulls every ounce of your body downward relentlessly.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "chair",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "r",
+          "e",
+          "l"
+        ]
+      },
+      {
+        "text": "Minutes stretch endlessly as your trembling leg muscles fully collapse.",
+        "visual": "timer",
+        "card": "4 HOURS",
+        "sub": "ELAPSED",
+        "scene": "chair",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "c",
+          "o",
+          "l"
+        ]
+      },
+      {
+        "text": "You cannot shift position or ease the crushing pressure.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "chair",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "c",
+          "r",
+          "u"
+        ]
+      },
+      {
+        "text": "Finally they untie the weights and throw you down.",
+        "visual": "stamp",
+        "card": "BROKEN",
+        "sub": "",
+        "scene": "street",
+        "others": 2,
+        "fx": "flash",
+        "red": [
+          "t",
+          "h",
+          "r"
+        ]
+      },
+      {
+        "text": "Discharged soldiers often could not walk upright for several days.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "street",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "n",
+          "o",
+          "t"
+        ]
+      }
+    ],
+    "end": "Could you endure four hours up there?",
+    "id": "f1227163601",
+    "series": "WHAT DID IT FEEL LIKE?"
+  },
+  {
+    "topic": "The Bilboes, Colonial Boston, 1680s",
+    "title": "The Bilboes",
+    "yt_title": "What did it feel like in iron bilboes? ⚓",
+    "beats": [
+      {
+        "text": "Heavy iron shackles slam shut across both your ankles.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "stocks",
+        "others": 2,
+        "fx": "lightning",
+        "red": [
+          "s",
+          "l",
+          "a"
+        ]
+      },
+      {
+        "text": "You missed Sunday sermon in Puritan Massachusetts.",
+        "visual": "card",
+        "card": "1682",
+        "sub": "BOSTON HARBOR",
+        "scene": "city",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "P",
+          "u",
+          "r"
+        ]
+      },
+      {
+        "text": "A long sliding iron bar locks your legs together.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "street",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "i",
+          "r",
+          "o"
+        ]
+      },
+      {
+        "text": "You are forced flat on the damp wooden pier.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "street",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "f",
+          "o",
+          "r"
+        ]
+      },
+      {
+        "text": "Neighbours walk past on their way to morning prayer.",
+        "visual": "crowd",
+        "card": "",
+        "sub": "",
+        "scene": "crowd",
+        "others": 3,
+        "fx": "none",
+        "red": [
+          "N",
+          "e",
+          "i"
+        ]
+      },
+      {
+        "text": "Cold sea wind freezes your stiff bare feet completely.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "street",
+        "others": 0,
+        "fx": "shake",
+        "red": [
+          "f",
+          "r",
+          "e"
+        ]
+      },
+      {
+        "text": "You cannot bend your knees even a single inch.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "stocks",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "c",
+          "a",
+          "n"
+        ]
+      },
+      {
+        "text": "Six full hours pass under the bitter winter sky.",
+        "visual": "timer",
+        "card": "6 HOURS",
+        "sub": "PUBLIC SHAME",
+        "scene": "street",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "S",
+          "i",
+          "x"
+        ]
+      },
+      {
+        "text": "The magistrate returns to unlock the heavy master padlock.",
+        "visual": "stamp",
+        "card": "RELEASED",
+        "sub": "",
+        "scene": "street",
+        "others": 2,
+        "fx": "flash",
+        "red": [
+          "p",
+          "a",
+          "d"
+        ]
+      },
+      {
+        "text": "These Spanish armada restraints were adopted by towns without stocks.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "street",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "S",
+          "p",
+          "a"
+        ]
+      }
+    ],
+    "end": "Could you lie still for six freezing hours?",
+    "id": "f1227163602",
+    "series": "WHAT DID IT FEEL LIKE?"
+  },
+  {
+    "topic": "The Kangue, Qing Dynasty China, 1870s",
+    "title": "The Cangue",
+    "yt_title": "What did it feel like in a wooden cangue? 🔒",
+    "beats": [
+      {
+        "text": "A fifty pound wooden frame bolts around your neck.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "stocks",
+        "others": 2,
+        "fx": "shake",
+        "red": [
+          "f",
+          "i",
+          "f"
+        ]
+      },
+      {
+        "text": "The imperial magistrate found you guilty of petty debt.",
+        "visual": "card",
+        "card": "1874",
+        "sub": "BEIJING MARKET",
+        "scene": "city",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "g",
+          "u",
+          "i"
+        ]
+      },
+      {
+        "text": "The massive flat board prevents your hands reaching your face.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "street",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "m",
+          "a",
+          "s"
+        ]
+      },
+      {
+        "text": "Official paper strips with your crime cover the wood.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "stocks",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "p",
+          "a",
+          "p"
+        ]
+      },
+      {
+        "text": "Crowds jostle and stare as you stand in the dust.",
+        "visual": "crowd",
+        "card": "",
+        "sub": "",
+        "scene": "crowd",
+        "others": 3,
+        "fx": "none",
+        "red": [
+          "s",
+          "t",
+          "a"
+        ]
+      },
+      {
+        "text": "You cannot drink water without a stranger feeding you.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "stocks",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "c",
+          "a",
+          "n"
+        ]
+      },
+      {
+        "text": "Night falls and you cannot lie down to sleep.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "street",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "c",
+          "a",
+          "n"
+        ]
+      },
+      {
+        "text": "The collar bears down on your aching shoulder blades.",
+        "visual": "timer",
+        "card": "DAY 14",
+        "sub": "OF 30 DAYS",
+        "scene": "street",
+        "others": 0,
+        "fx": "shake",
+        "red": [
+          "a",
+          "c",
+          "h"
+        ]
+      },
+      {
+        "text": "The constable arrives to break the sealed wax paper.",
+        "visual": "stamp",
+        "card": "CLEARED",
+        "sub": "",
+        "scene": "street",
+        "others": 2,
+        "fx": "flash",
+        "red": [
+          "s",
+          "e",
+          "a"
+        ]
+      },
+      {
+        "text": "Some prisoners starved simply because nobody stopped to feed them.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "street",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "s",
+          "t",
+          "a"
+        ]
+      }
+    ],
+    "end": "Would you survive two weeks in the street?",
+    "id": "f1227163603",
+    "series": "WHAT DID IT FEEL LIKE?"
+  },
+  {
+    "topic": "The Cuckoo Cell, Eastern State Penitentiary, 1830s",
+    "title": "Total Solitude",
+    "yt_title": "What did it feel like locked in total silence? 🤫",
+    "beats": [
+      {
+        "text": "A thick hood pulls violently over your eyes.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 2,
+        "fx": "lightning",
+        "red": [
+          "t",
+          "h",
+          "i"
+        ]
+      },
+      {
+        "text": "Welcome to the world first absolute solitary prison.",
+        "visual": "card",
+        "card": "1836",
+        "sub": "PHILADELPHIA",
+        "scene": "cell",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "s",
+          "o",
+          "l"
+        ]
+      },
+      {
+        "text": "An iron door clangs shut behind your shivering back.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 0,
+        "fx": "shake",
+        "red": [
+          "c",
+          "l",
+          "a"
+        ]
+      },
+      {
+        "text": "The only sunlight enters through a tiny ceiling skylight.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "s",
+          "k",
+          "y"
+        ]
+      },
+      {
+        "text": "Guards wear flannel slippers so you hear no footsteps.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "n",
+          "o",
+          ""
+        ]
+      },
+      {
+        "text": "Speaking aloud brings immediate loss of bread and water.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "S",
+          "p",
+          "e"
+        ]
+      },
+      {
+        "text": "Your only possession is an unread King James Bible.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "B",
+          "i",
+          "b"
+        ]
+      },
+      {
+        "text": "Seasons pass outside the masonry walls in complete silence.",
+        "visual": "timer",
+        "card": "18 MONTHS",
+        "sub": "NO VOICES",
+        "scene": "cell",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "s",
+          "i",
+          "l"
+        ]
+      },
+      {
+        "text": "Your sentence ends as a stranger removes the hood.",
+        "visual": "stamp",
+        "card": "RELEASED",
+        "sub": "",
+        "scene": "cell",
+        "others": 1,
+        "fx": "flash",
+        "red": [
+          "s",
+          "t",
+          "r"
+        ]
+      },
+      {
+        "text": "Charles Dickens visited this prison and called it psychological torture.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "p",
+          "s",
+          "y"
+        ]
+      }
+    ],
+    "end": "Could your mind survive eighteen months of silence?",
+    "id": "f1227163604",
+    "series": "WHAT DID IT FEEL LIKE?"
+  },
+  {
+    "topic": "The Boiled Tongue Cell, Millbank Prison, 1820s",
+    "title": "The Dark Cells",
+    "yt_title": "What did it feel like in Millbank dark cells? ⬛",
+    "beats": [
+      {
+        "text": "Triple wooden doors seal you in absolute blackness.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 1,
+        "fx": "lightning",
+        "red": [
+          "a",
+          "b",
+          "s"
+        ]
+      },
+      {
+        "text": "Built on a London marsh to reform incorrigibles.",
+        "visual": "card",
+        "card": "1823",
+        "sub": "MILLBANK PRISON",
+        "scene": "dungeon",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "r",
+          "e",
+          "f"
+        ]
+      },
+      {
+        "text": "You cannot see your hand touching your own nose.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "c",
+          "a",
+          "n"
+        ]
+      },
+      {
+        "text": "Heavy oak padding muffles every sound from outside hallways.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "m",
+          "u",
+          "f"
+        ]
+      },
+      {
+        "text": "Damp river air crawls across your bare limestone floor.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "dungeon",
+        "others": 0,
+        "fx": "shake",
+        "red": [
+          "l",
+          "i",
+          "m"
+        ]
+      },
+      {
+        "text": "You sit upright on a flat oak sleeping plank.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "s",
+          "l",
+          "e"
+        ]
+      },
+      {
+        "text": "Without day or night your mind invents whispering phantoms.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "p",
+          "h",
+          "a"
+        ]
+      },
+      {
+        "text": "A tiny hatch slides open once daily for cold broth.",
+        "visual": "timer",
+        "card": "DAY 7",
+        "sub": "SOLITARY",
+        "scene": "cell",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "c",
+          "o",
+          "l"
+        ]
+      },
+      {
+        "text": "The bolt screeches open and blinding light rushes in.",
+        "visual": "stamp",
+        "card": "PAROLED",
+        "sub": "",
+        "scene": "cell",
+        "others": 2,
+        "fx": "flash",
+        "red": [
+          "b",
+          "l",
+          "i"
+        ]
+      },
+      {
+        "text": "Prisoners begged for hard labour just to escape the dark.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "cell",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "b",
+          "e",
+          "g"
+        ]
+      }
+    ],
+    "end": "Would you lose your mind in total dark?",
+    "id": "f1227163605",
+    "series": "WHAT DID IT FEEL LIKE?"
+  },
+  {
+    "topic": "The Iron Gag, Newgate Prison, 1770s",
+    "title": "The Iron Gag",
+    "yt_title": "What did it feel like in an iron gag? 🤐",
+    "beats": [
+      {
+        "text": "Cold forged iron forces your jaw wide open.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "chair",
+        "others": 2,
+        "fx": "shake",
+        "red": [
+          "w",
+          "i",
+          "d"
+        ]
+      },
+      {
+        "text": "You cursed at a keeper inside Newgate prison.",
+        "visual": "card",
+        "card": "1778",
+        "sub": "NEWGATE PRISON",
+        "scene": "dungeon",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "c",
+          "u",
+          "r"
+        ]
+      },
+      {
+        "text": "An iron prong pins your tongue flat and immovable.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "chair",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "p",
+          "i",
+          "n"
+        ]
+      },
+      {
+        "text": "Leather straps buckle securely behind your sweat soaked neck.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "room",
+        "others": 2,
+        "fx": "none",
+        "red": [
+          "L",
+          "e",
+          "a"
+        ]
+      },
+      {
+        "text": "Other convicts crowd the barred gallery laughing at you.",
+        "visual": "crowd",
+        "card": "",
+        "sub": "",
+        "scene": "crowd",
+        "others": 3,
+        "fx": "none",
+        "red": [
+          "l",
+          "a",
+          "u"
+        ]
+      },
+      {
+        "text": "You cannot swallow your own saliva as it pools.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "chair",
+        "others": 0,
+        "fx": "none",
+        "red": [
+          "c",
+          "a",
+          "n"
+        ]
+      },
+      {
+        "text": "Your throat dries out from the constant rush of air.",
+        "visual": "close",
+        "card": "",
+        "sub": "",
+        "scene": "chair",
+        "others": 0,
+        "fx": "shake",
+        "red": [
+          "c",
+          "o",
+          "n"
+        ]
+      },
+      {
+        "text": "The turnkey counts every second on his pocket watch.",
+        "visual": "timer",
+        "card": "3 HOURS",
+        "sub": "SILENCED",
+        "scene": "room",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "p",
+          "o",
+          "c"
+        ]
+      },
+      {
+        "text": "The key clicks and the iron device pulls free.",
+        "visual": "stamp",
+        "card": "REMOVED",
+        "sub": "",
+        "scene": "chair",
+        "others": 2,
+        "fx": "flash",
+        "red": [
+          "p",
+          "u",
+          "l"
+        ]
+      },
+      {
+        "text": "Victims could rarely speak clearly for hours after removal.",
+        "visual": "wide",
+        "card": "",
+        "sub": "",
+        "scene": "room",
+        "others": 1,
+        "fx": "none",
+        "red": [
+          "r",
+          "a",
+          "r"
+        ]
+      }
+    ],
+    "end": "Could you endure three hours unable to swallow?",
+    "id": "f1227163606",
+    "series": "WHAT DID IT FEEL LIKE?"
   }
 ]
